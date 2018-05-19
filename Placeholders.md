@@ -1,5 +1,32 @@
 - **[AcidIsland](https://github.com/help-chat/placeholderapi/wiki/placeholders#acidisland)**  
 - **[Advanced Abilities](test)**
+- **[AdvancedCustomMenu+](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#advancedcustommenu)**
+- **[Animated Menu](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#animated-menu)**
+- **[ASkyBlock](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#askyblock)**
+- **[ASkyBlock/AcidIsland Island Border](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#askyblockacidisland-island-border)**
+- **[AutoRank](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#autorank)**
+- **[AutoSell](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#autosell)**
+- **[BattleLevels](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#battlelevels)**
+- **[BeautyQuests](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#beautyquests)**
+- **[BlockQuest](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#blockquest)**
+- **[CarlTheCreeper](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#carlthecreeper)**
+- **[ChatColor+](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#chatcolor)**
+- **[ChatColor+ Premium](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#chatcolor-premium)**
+- **[CheckNameHistory](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#checknamehistory)**
+- **[ChatReaction](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#chatreaction)**
+- **[Clans-API for Spigot/Clan tag in chat](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#clans-api-for-spigotclan-tag-in-chat)**
+- **[Clans | Clan System | Full GUI + Commands](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#clans--clan-system--full-gui--commands)**
+- **[CombatLogX](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#combatlogx)**
+- **[Compassance](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#compassance)**
+- **[CraftConomy](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#craftconomy)**
+- **[CraftingStore.net](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#craftingstorenet)**
+- **[DeliveryMan](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#deliveryman)**
+- **[DeluxePM](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#deluxepm)**
+- **[DeluxeTags](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#deluxetags)**
+- **[Denize](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#denizen)**
+- **[DiscordSRV](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#discordsrv)**
+- **[DonateParty](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#donateparty)**
+- **[Enjin & DonationCraft 2.x](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#enjin--donationcraft-2x)**
 
 ***
 
