@@ -2,5 +2,5 @@
 
 ***
 
-### **AcidIsland** ([top](https://github.com/help-chat/placeholderapi/wiki/placeholders))
+### **[AcidIsland](https://www.spigotmc.org/resources/acidisland.581/)**
 LINK: https://www.spigotmc.org/resources/acidisland.581/
