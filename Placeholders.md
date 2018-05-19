@@ -135,7 +135,7 @@
 %blockquest_allblocks%
 ```
 
-- ### **[CarlTheCreeper | High Quality Reward Plugin |](https://www.spigotmc.org/resources/carlthecreeper-high-quality-reward-plugin.18008/)**
+- ### **[CarlTheCreeper](https://www.spigotmc.org/resources/carlthecreeper-high-quality-reward-plugin.18008/)**
 > NO DOWNLOAD COMMAND
 
 ```
@@ -213,7 +213,7 @@
 %combatlogx_enemy_health%
 ```
 
-- ### **[Compassance | Personalized Action Bar | No Longer Supported](https://www.spigotmc.org/resources/compassance-personalized-action-bar-no-longer-supported.18327/)**
+- ### **[Compassance](https://www.spigotmc.org/resources/compassance-personalized-action-bar-no-longer-supported.18327/)**
 > NO DOWNLOAD COMMAND 
 
 ```
@@ -234,7 +234,7 @@
 %craftconomy_<currency>@int% will return an integer of the player's balance in the specified currency (use this for DeluxeMenus)
 ```
 
-- ### **[CraftingStore.net - Minecraft donation system](https://www.spigotmc.org/resources/craftingstore-net-free-minecraft-donation-system.31331/)**
+- ### **[CraftingStore.net](https://www.spigotmc.org/resources/craftingstore-net-free-minecraft-donation-system.31331/)**
 > NO DOWNLOAD COMMAND 
 
 ```
@@ -316,7 +316,7 @@
 %discordsrv_user_top_role_color%
 ```
 
-- ### **[DonateParty]**
+- ### **DonateParty**
 > NO DOWNLOAD COMMAND 
 
 ```
