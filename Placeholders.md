@@ -116,6 +116,225 @@
 %battlelevels_neededfornextremaining%
 ```
 
+- ### **[BeautyQuests](https://www.spigotmc.org/resources/beautyquests.39255/)**
+> NO DOWNLOAD COMMAND
 
+```
+%beautyquests_player_inprogress_amount%
+%beautyquests_player_finished_amount%
+%beautyquests_total_amount%
+%beautyquests_advancement_ID%
+```
+
+- ### **[BlockQuest](https://www.spigotmc.org/resources/blockquest-animations-mysql-support-and-particles-free-open-source.32729/)**
+> NO DOWNLOAD COMMAND
+
+```
+%blockquest_blocksfound%
+%blockquest_blocksleft%
+%blockquest_allblocks%
+```
+
+- ### **[CarlTheCreeper | High Quality Reward Plugin |](https://www.spigotmc.org/resources/carlthecreeper-high-quality-reward-plugin.18008/)**
+> NO DOWNLOAD COMMAND
+
+```
+%carlthecreeper_cooldown_<reward>%
+%carlthecreeper_statistic_rewards_claimed%
+```
+
+- ### **[ChatColor+](https://www.spigotmc.org/resources/chatcolor.1546/)**
+> NO DOWNLOAD COMMAND 
+
+```
+%chatcolorplus_chatcolor%
+%chatcolorplus_namecolor%
+```
+
+- ### **[ChatColor+ Premium](https://www.spigotmc.org/resources/chatcolor-premium.54093/)**
+> NO DOWNLOAD COMMAND 
+
+```
+%chatcolorpremium_chat_color%
+%chatcolorpremium_tab_color%
+%chatcolorpremium_sign_color%
+%chatcolorpremium_font%
+
+%chatcolorpremium_chat_color_name%
+%chatcolorpremium_sign_color_name%
+%chatcolorpremium_name_color_name%
+%chatcolorpremium_tab_color_name%
+%chatcolorpremium_name_color%
+```
+
+- ### **[CheckNameHistory](https://www.spigotmc.org/resources/checknamehistory.3768/)**
+> /papi ecloud download CheckNameHistory
+
+```
+%checknamehistory_previous_names_<#>%
+%checknamehistory_previous_name_date_<#>%
+```
+
+- ### **[ChatReaction](https://www.spigotmc.org/resources/chatreaction.3748/)**
+> /papi ecloud download ChatReaction
+
+```
+%chatreaction_wins%
+```
+
+- ### **[Clans-API for Spigot/Clan tag in chat](https://www.spigotmc.org/resources/clans-api-for-spigot-clan-tag-in-chat.31547/)**
+> NO DOWNLOAD COMMAND 
+
+```
+%clantagprovider_clantag_custom_design%
+%clantagprovider_clantag%
+```
+
+- ### **[Clans | Clan System | Full GUI + Commands](https://www.spigotmc.org/resources/clans-clan-system-full-gui-commands.34696/)**
+> NO DOWNLOAD COMMAND 
+
+```
+%clansystem_clan%
+%clansystem_clan_level%
+%clansystem_clan_leader%
+%clansystem_clan_balance%
+%clansystem_clan_rank%
+%clansystem_clan_deaths%
+%clansystem_clan_kills%
+%clansystem_clan_size%
+```
+
+- ### **[CombatLogX](https://www.spigotmc.org/resources/combatlogx.31689/)**
+> NO DOWNLOAD COMMAND 
+
+```
+%combatlogx_time_left%
+%combatlogx_enemy_name%
+%combatlogx_enemy_health%
+```
+
+- ### **[Compassance | Personalized Action Bar | No Longer Supported](https://www.spigotmc.org/resources/compassance-personalized-action-bar-no-longer-supported.18327/)**
+> NO DOWNLOAD COMMAND 
+
+```
+%compassance_p_string%
+%compassance_p_selectedtheme%
+%compassance_p_target%
+%compassance_p_target_location%
+%compassance_p_target_distance%
+%compassance_p_string_theme_<theme-id>%
+```
+
+- ### **[CraftConomy](https://www.spigotmc.org/resources/craftconomy.2395/)**
+/papi ecloud download CraftConomy
+
+```
+%craftconomy_<currency>% will return a double of the player's balance in the specified currency
+%craftconomy_<currency>@10% will return 10 times the players balance in the specified currency
+%craftconomy_<currency>@int% will return an integer of the player's balance in the specified currency (use this for DeluxeMenus)
+```
+
+- ### **[CraftingStore.net - Minecraft donation system](https://www.spigotmc.org/resources/craftingstore-net-free-minecraft-donation-system.31331/)**
+> NO DOWNLOAD COMMAND 
+
+```
+%craftingstore_donator%
+%craftingstore_donator_1%
+%craftingstore_donator_2%
+%craftingstore_donator_3%
+%craftingstore_donator_4%
+%craftingstore_donator_5%
+
+%craftingstore_payment%
+%craftingstore_payment_1%
+%craftingstore_payment_2%
+%craftingstore_payment_3%
+%craftingstore_payment_4%
+%craftingstore_payment_5%
+```
+
+- ### **[DeliveryMan](https://www.spigotmc.org/resources/1-9-1-8-delivery-man-cheap-easy-fast.14131/)**
+> NO DOWNLOAD COMMAND 
+
+```
+%deliveryman_prizes_all%
+%deliveryman_prizes_from:[menu id]%
+%deliveryman_has_prize:[menu id]:[prize id]%
+```
+
+- ### **[DeluxePM](https://www.spigotmc.org/resources/deluxepm.52599/)**
+> /papi ecloud download DeluxePM
+
+```
+%deluxepm_status%
+```
+
+- ### **[DeluxeTags](https://www.spigotmc.org/resources/deluxetags.4390/)**
+/papi ecloud download DeluxeTags
+
+```
+%deluxetags_tag%
+%deluxetags_identifier%
+%deluxetags_description%
+%deluxetags_amount%
+```
+
+- ### **[Denizen](https://www.spigotmc.org/resources/denizen.21039/)**
+> NO DOWNLOAD COMMAND 
+
+```
+%denizen_<denizen-tag>% (EX: %denizen_<player.flag[MyFlag]>% )
+```
+
+- ### **[DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/)**
+> NO DOWNLOAD COMMAND 
+
+```
+%discordsrv_guild_id%
+%discordsrv_guild_name%
+%discordsrv_guild_icon_id%
+%discordsrv_guild_icon_url%
+%discordsrv_guild_splash_id%
+%discordsrv_guild_splash_url%
+%discordsrv_guild_owner_effective_name%
+%discordsrv_guild_owner_nickname%
+%discordsrv_guild_owner_game_name%
+%discordsrv_guild_owner_game_url%
+%discordsrv_guild_bot_effective_name%
+%discordsrv_guild_bot_nickname%
+%discordsrv_guild_bot_game_name%
+%discordsrv_guild_bot_game_url%
+%discordsrv_user_id%
+%discordsrv_user_name%
+%discordsrv_user_effective_name%
+%discordsrv_user_nickname%
+%discordsrv_user_online_status%
+%discordsrv_user_game_name%
+%discordsrv_user_game_url%
+%discordsrv_user_top_role_id%
+%discordsrv_user_top_role_name%
+%discordsrv_user_top_role_color%
+```
+
+- ### **[DonateParty]**
+> NO DOWNLOAD COMMAND 
+
+```
+%donateparty_goal%
+%donateparty_goal_needed%
+```
+
+- ### **[Enjin & DonationCraft 2.x](https://dev.bukkit.org/projects/emp)**
+> /papi ecloud download Enjin
+
+```
+%enjinminecraftplugin_points%
+```
+
+- ### **[]()**
+>
+
+```
+```
 
 
