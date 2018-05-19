@@ -1,5 +1,5 @@
 - **[AcidIsland](https://github.com/help-chat/placeholderapi/wiki/placeholders#acidisland)**  
-- **[Advanced Abilities](test)**
+- **[Advanced Abilities](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#advanced-abilities)**
 - **[AdvancedCustomMenu+](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#advancedcustommenu)**
 - **[Animated Menu](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#animated-menu)**
 - **[ASkyBlock](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#askyblock)**
