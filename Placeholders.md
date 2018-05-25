@@ -1,3 +1,4 @@
+## **A**
 - **[AcidIsland](https://github.com/help-chat/placeholderapi/wiki/placeholders#acidisland)**  
 - **[Advanced Abilities](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#advanced-abilities)**
 - **[AdvancedCustomMenu+](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#advancedcustommenu)**
@@ -6,9 +7,11 @@
 - **[ASkyBlock/AcidIsland Island Border](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#askyblockacidisland-island-border)**
 - **[AutoRank](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#autorank)**
 - **[AutoSell](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#autosell)**
+## **B**
 - **[BattleLevels](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#battlelevels)**
 - **[BeautyQuests](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#beautyquests)**
 - **[BlockQuest](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#blockquest)**
+## **C**
 - **[CarlTheCreeper](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#carlthecreeper)**
 - **[ChatColor+](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#chatcolor)**
 - **[ChatColor+ Premium](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#chatcolor-premium)**
@@ -20,13 +23,22 @@
 - **[Compassance](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#compassance)**
 - **[CraftConomy](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#craftconomy)**
 - **[CraftingStore.net](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#craftingstorenet)**
+## **D**
 - **[DeliveryMan](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#deliveryman)**
 - **[DeluxePM](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#deluxepm)**
 - **[DeluxeTags](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#deluxetags)**
 - **[Denize](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#denizen)**
 - **[DiscordSRV](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#discordsrv)**
 - **[DonateParty](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#donateparty)**
+## **E**
 - **[Enjin & DonationCraft 2.x](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#enjin--donationcraft-2x)**
+## **F**
+## **G**
+## **A**
+## **A**
+## **A**
+## **A**
+
 
 ***
 
