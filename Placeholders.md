@@ -1,38 +1,46 @@
 # \### WORK IN PROGRESS \### #
+This is a list of all available placeholders.  
+A download-command for the extenion can be found at the area of the placeholder.
+
 ## **A**
-- **[AcidIsland](https://github.com/help-chat/placeholderapi/wiki/placeholders#acidisland)**  
-- **[Advanced Abilities](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#advanced-abilities)**
-- **[AdvancedCustomMenu+](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#advancedcustommenu)**
-- **[Animated Menu](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#animated-menu)**
-- **[ASkyBlock](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#askyblock)**
-- **[ASkyBlock/AcidIsland Island Border](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#askyblockacidisland-island-border)**
-- **[AutoRank](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#autorank)**
-- **[AutoSell](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#autosell)**
+- **[[AcidIsland|Placeholders#acidisland]]**
+- **[[Advanced Abilities|Placeholders#advanced-abilities]]**
+- **[[AdvancedCustomMenu+|Placeholders#advancedcustommenu]]**
+- **[[Animated Menu|Placeholders#animated-menu]]**
+- **[[ASkyBlock|Placeholders#askyblock]]**
+- **[[ASkyBlock/AcidIsland Island Border|Placeholders#askyblockacidisland-island-border]]**
+- **[[AutoRank|Placeholders#autorank]]**
+- **[[AutoSell|Placeholders#autosell]]**
+
 ## **B**
-- **[BattleLevels](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#battlelevels)**
-- **[BeautyQuests](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#beautyquests)**
-- **[BlockQuest](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#blockquest)**
+- **[[BattleLevels|Placeholders#battlelevels]]**
+- **[[BeautyQuests|Placeholders#beautyquests]]**
+- **[[BlockQuests|Placeholders#blockquests]]**
+
 ## **C**
-- **[CarlTheCreeper](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#carlthecreeper)**
-- **[ChatColor+](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#chatcolor)**
-- **[ChatColor+ Premium](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#chatcolor-premium)**
-- **[CheckNameHistory](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#checknamehistory)**
-- **[ChatReaction](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#chatreaction)**
-- **[Clans-API for Spigot/Clan tag in chat](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#clans-api-for-spigotclan-tag-in-chat)**
-- **[Clans | Clan System | Full GUI + Commands](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#clans--clan-system--full-gui--commands)**
-- **[CombatLogX](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#combatlogx)**
-- **[Compassance](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#compassance)**
-- **[CraftConomy](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#craftconomy)**
-- **[CraftingStore.net](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#craftingstorenet)**
+- **[[CarlTheCreeper|Placeholders#carlthecreeper]]**
+- **[[ChatColor+|Placeholders#chatcolor]]**
+- **[[ChatColor+ Premium|Placeholders#chatcolor-premium]]**
+- **[[ChatReaction|Placeholders#chatreaction]]**
+- **[[CheckNameHistory|Placeholders#checknamehistory]]**
+- **[[Clans-API for Spigot/Clan tag in chat|Placeholders#clans-api-for-spigotclan-tag-in-chat]]**
+- **[[Clans|Placeholders#clans]]**
+- **[[CombatLogX|Placeholders#combatlogx]]**
+- **[[Compassance|Placeholders#compassance]]**
+- **[[CraftConomy|Placeholders#craftconomy]]**
+- **[[CraftingStore.net|Placeholders#craftingstorenet]]**
+
 ## **D**
-- **[DeliveryMan](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#deliveryman)**
-- **[DeluxePM](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#deluxepm)**
-- **[DeluxeTags](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#deluxetags)**
-- **[Denize](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#denizen)**
-- **[DiscordSRV](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#discordsrv)**
-- **[DonateParty](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#donateparty)**
+- **[[DeliveryMan|Placeholders#deliveryman]]**
+- **[[DeluxePM|Placeholders#deluxepm]]**
+- **[[DeluxeTags|Placeholders#deluxetags]]**
+- **[[Denize|Placeholders#denize]]**
+- **[[DiscordSRV|Placeholders#discordsrv]]**
+- **[[DonateParty|Placeholders#donateparty]]**
+
 ## **E**
-- **[Enjin & DonationCraft 2.x](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#enjin--donationcraft-2x)**
+- **[[Enjin & DonationCraft 2.x|Placeholders#enjin--donationcraft-2x]]**
+
 ## **F**
 - **[]()**
 - **[]()**
@@ -40,6 +48,7 @@
 - **[]()**
 - **[]()**
 - **[]()**
+
 ## **G**
 - **[]()**
 - **[]()**
@@ -47,6 +56,7 @@
 - **[]()**
 - **[]()**
 - **[]()**
+
 ## **H**
 - **[]()**
 - **[]()**
@@ -54,6 +64,7 @@
 - **[]()**
 - **[]()**
 - **[]()**
+
 ## **J**
 - **[]()**
 - **[]()**
@@ -61,6 +72,7 @@
 - **[]()**
 - **[]()**
 - **[]()**
+
 ## **K**
 - **[]()**
 - **[]()**
@@ -68,6 +80,7 @@
 - **[]()**
 - **[]()**
 - **[]()**
+
 ## **L**
 - **[]()**
 - **[]()**
@@ -75,7 +88,6 @@
 - **[]()**
 - **[]()**
 - **[]()**
-
 
 ***
 
@@ -92,6 +104,7 @@
 %acidisland_team_size%  
 %acidisland_coop_islands%
 ```
+----
 
 - ### **[Advanced Abilities](https://www.spigotmc.org/resources/advanced-abilities.21983/)**
 > NO DOWNLOAD COMAND  
@@ -100,6 +113,7 @@
 %advancedabilities_<ability_name>_level%  
 %advancedabilities_<ability_name>_bar%
 ```
+----
 
 - ### **[AdvancedCustomMenu+](https://www.spigotmc.org/resources/advancedcustommenu.47945/)**
 > NO DOWNLOAD COMAND  
@@ -109,14 +123,15 @@
 %advancedcustommenu_name%  
 %advancedcustommenu_items%
 ```
+----
 
 - ### **[Animated Menu](https://www.spigotmc.org/resources/animated-menu.4690/)**
 > NO DOWNLOAD COMAND  
 
 **( [] = optional )**  
 ```
-%animatedmenu_motd_<ip>_[port]%  
-%animatedmenu_status_<ip>_[port]_<onlinemessage>_<offlinemessage>%  
+%animatedmenu_motd_<ip>[_port]%  
+%animatedmenu_status_<ip>[_port]_<onlinemessage>_<offlinemessage>%  
 ```
 
 **Examples:** 
@@ -124,6 +139,7 @@
 %animatedmenu_status_testplugins.com_&aOnline_&cOffline%  
 %animatedmenu_status_testplugins.com_25565_&aOnline_&cOffline%  
 ```
+----
 
 - ### **[ASkyBlock](https://www.spigotmc.org/resources/askyblock.1220/)**
 > /papi ecloud download ASkyBlock
@@ -138,6 +154,7 @@
 %askyblock_has_island%
 %askyblock_owner%
 ```
+----
 
 - ### **[ASkyBlock/AcidIsland Island Border](https://www.spigotmc.org/resources/askyblock-acidisland-island-border.56320)**
 > NO DOWNLOAD COMAND 
@@ -145,6 +162,7 @@
 ```
 %isborder_status%
 ```
+----
 
 - ### **[AutoRank](https://www.spigotmc.org/resources/autorank.3239/)**
 > /papi ecloud download AutoRank
@@ -158,6 +176,7 @@
 %autorank_global_time%
 %autorank_global_time_formatted%
 ```
+----
 
 - ### **[AutoSell](https://www.spigotmc.org/resources/autosell.2157/)**
 > /papi ecloud download AutoSell
@@ -174,6 +193,7 @@
 %autosell_time_multiplier_minsleft%
 %autosell_time_multiplier_timeleft%
 ```
+----
 
 - ### **[BattleLevels](https://www.spigotmc.org/resources/battlelevels.2218/)**
 > NO DOWNLOAD COMMAND
@@ -191,6 +211,7 @@
 %battlelevelseededfornext%
 %battlelevels_neededfornextremaining%
 ```
+----
 
 - ### **[BeautyQuests](https://www.spigotmc.org/resources/beautyquests.39255/)**
 > NO DOWNLOAD COMMAND
@@ -201,6 +222,7 @@
 %beautyquests_total_amount%
 %beautyquests_advancement_ID%
 ```
+----
 
 - ### **[BlockQuest](https://www.spigotmc.org/resources/blockquest-animations-mysql-support-and-particles-free-open-source.32729/)**
 > NO DOWNLOAD COMMAND
@@ -210,6 +232,7 @@
 %blockquest_blocksleft%
 %blockquest_allblocks%
 ```
+----
 
 - ### **[CarlTheCreeper](https://www.spigotmc.org/resources/carlthecreeper-high-quality-reward-plugin.18008/)**
 > NO DOWNLOAD COMMAND
@@ -218,6 +241,7 @@
 %carlthecreeper_cooldown_<reward>%
 %carlthecreeper_statistic_rewards_claimed%
 ```
+----
 
 - ### **[ChatColor+](https://www.spigotmc.org/resources/chatcolor.1546/)**
 > NO DOWNLOAD COMMAND 
@@ -226,6 +250,7 @@
 %chatcolorplus_chatcolor%
 %chatcolorplus_namecolor%
 ```
+----
 
 - ### **[ChatColor+ Premium](https://www.spigotmc.org/resources/chatcolor-premium.54093/)**
 > NO DOWNLOAD COMMAND 
@@ -242,6 +267,15 @@
 %chatcolorpremium_tab_color_name%
 %chatcolorpremium_name_color%
 ```
+----
+
+- ### **[ChatReaction](https://www.spigotmc.org/resources/chatreaction.3748/)**
+> /papi ecloud download ChatReaction
+
+```
+%chatreaction_wins%
+```
+----
 
 - ### **[CheckNameHistory](https://www.spigotmc.org/resources/checknamehistory.3768/)**
 > /papi ecloud download CheckNameHistory
@@ -250,13 +284,7 @@
 %checknamehistory_previous_names_<#>%
 %checknamehistory_previous_name_date_<#>%
 ```
-
-- ### **[ChatReaction](https://www.spigotmc.org/resources/chatreaction.3748/)**
-> /papi ecloud download ChatReaction
-
-```
-%chatreaction_wins%
-```
+----
 
 - ### **[Clans-API for Spigot/Clan tag in chat](https://www.spigotmc.org/resources/clans-api-for-spigot-clan-tag-in-chat.31547/)**
 > NO DOWNLOAD COMMAND 
@@ -265,8 +293,9 @@
 %clantagprovider_clantag_custom_design%
 %clantagprovider_clantag%
 ```
+----
 
-- ### **[Clans | Clan System | Full GUI + Commands](https://www.spigotmc.org/resources/clans-clan-system-full-gui-commands.34696/)**
+- ### **[Clans](https://www.spigotmc.org/resources/clans-clan-system-full-gui-commands.34696/)**
 > NO DOWNLOAD COMMAND 
 
 ```
@@ -279,6 +308,7 @@
 %clansystem_clan_kills%
 %clansystem_clan_size%
 ```
+----
 
 - ### **[CombatLogX](https://www.spigotmc.org/resources/combatlogx.31689/)**
 > NO DOWNLOAD COMMAND 
@@ -288,6 +318,7 @@
 %combatlogx_enemy_name%
 %combatlogx_enemy_health%
 ```
+----
 
 - ### **[Compassance](https://www.spigotmc.org/resources/compassance-personalized-action-bar-no-longer-supported.18327/)**
 > NO DOWNLOAD COMMAND 
@@ -300,15 +331,23 @@
 %compassance_p_target_distance%
 %compassance_p_string_theme_<theme-id>%
 ```
+----
 
 - ### **[CraftConomy](https://www.spigotmc.org/resources/craftconomy.2395/)**
-/papi ecloud download CraftConomy
+> /papi ecloud download CraftConomy
+
+**([] = Optional)**
 
 ```
-%craftconomy_<currency>% will return a double of the player's balance in the specified currency
-%craftconomy_<currency>@10% will return 10 times the players balance in the specified currency
-%craftconomy_<currency>@int% will return an integer of the player's balance in the specified currency (use this for DeluxeMenus)
+%craftconomy_<currency>[option]%
 ```
+**About the options**:  
+CraftConomy's placeholders allow the addition of extra "arguments", to return a certain value.
+- `@[number]` Returns [number] times of the players balance in the specified currency.  
+Example: `%craftconomy_YourCurrency_@10%` returns 100 YourCurrency, if the player has 10 YourCurrency.
+- `@int` CraftConomy normally returns the value as a double. This option returns it as an integer.  
+This can be used in plugins, that require a integer. (e.g. DeluxeMenus)
+----
 
 - ### **[CraftingStore.net](https://www.spigotmc.org/resources/craftingstore-net-free-minecraft-donation-system.31331/)**
 > NO DOWNLOAD COMMAND 
@@ -328,6 +367,7 @@
 %craftingstore_payment_4%
 %craftingstore_payment_5%
 ```
+----
 
 - ### **[DeliveryMan](https://www.spigotmc.org/resources/1-9-1-8-delivery-man-cheap-easy-fast.14131/)**
 > NO DOWNLOAD COMMAND 
@@ -337,6 +377,7 @@
 %deliveryman_prizes_from:[menu id]%
 %deliveryman_has_prize:[menu id]:[prize id]%
 ```
+----
 
 - ### **[DeluxePM](https://www.spigotmc.org/resources/deluxepm.52599/)**
 > /papi ecloud download DeluxePM
@@ -344,6 +385,7 @@
 ```
 %deluxepm_status%
 ```
+----
 
 - ### **[DeluxeTags](https://www.spigotmc.org/resources/deluxetags.4390/)**
 /papi ecloud download DeluxeTags
@@ -354,6 +396,7 @@
 %deluxetags_description%
 %deluxetags_amount%
 ```
+----
 
 - ### **[Denizen](https://www.spigotmc.org/resources/denizen.21039/)**
 > NO DOWNLOAD COMMAND 
@@ -361,6 +404,7 @@
 ```
 %denizen_<denizen-tag>% (EX: %denizen_<player.flag[MyFlag]>% )
 ```
+----
 
 - ### **[DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/)**
 > NO DOWNLOAD COMMAND 
@@ -391,6 +435,7 @@
 %discordsrv_user_top_role_name%
 %discordsrv_user_top_role_color%
 ```
+----
 
 - ### **DonateParty**
 > NO DOWNLOAD COMMAND 
@@ -399,6 +444,7 @@
 %donateparty_goal%
 %donateparty_goal_needed%
 ```
+----
 
 - ### **[Enjin & DonationCraft 2.x](https://dev.bukkit.org/projects/emp)**
 > /papi ecloud download Enjin
@@ -406,6 +452,7 @@
 ```
 %enjinminecraftplugin_points%
 ```
+----
 
 - ### **[EpicFriends](https://www.spigotmc.org/resources/%E2%96%B6-epicfriends-%E2%97%80-1-7-1-12-bungeecord-mysql-sqlite-gui.11294/)**
 > NO DOWNLOAD COMMAND 
@@ -414,6 +461,7 @@
 %epicfriends_friendcount%
 %epicfriends_friendcount_online%
 ```
+----
 
 - ### **[essCore](https://www.spigotmc.org/resources/esscore.37766/)**
 > NO DOWNLOAD COMMAND 
@@ -426,6 +474,7 @@
 %esscore_is_muted%
 %esscore_is_frozen%
 ```
+----
 
 - ### **[Essentials](https://ci.ender.zone/job/EssentialsX/)**
 > /papi ecloud download Essentials
@@ -447,6 +496,7 @@
 %essentials_fly%
 %essentials_safe_online%.
 ```
+----
 
 - ### **[EZBlocks](https://www.spigotmc.org/resources/ezblocks.1499/)**
 > /papi ecloud download EZBlocks
@@ -454,6 +504,7 @@
 ```
 %ezblocks_broken%
 ```
+----
 
 - ### **[EZPrestige](https://www.spigotmc.org/resources/ezprestige.1794/)**
 > /papi ecloud download EZPrestige
@@ -464,6 +515,7 @@
 %ezprestige_nextprestige%
 %ezprestige_nextprestigetag%
 ```
+----
 
 - ### **[EZRanksPro](https://www.spigotmc.org/resources/ezrankspro.10731/)**
 > /papi ecloud download EZRanksPro
@@ -488,6 +540,7 @@
 %ezrankspro_lastrank%
 %ezrankspro_lastrankprefix%
 ```
+----
 
 - ### **[Factions MCore](https://www.spigotmc.org/resources/factions.1900/)**
 > /papi ecloud download Factions
@@ -504,6 +557,7 @@
 %factions_onlinemembers%
 %factions_allmembers%
 ```
+----
 
 - ### **[FactionsUUID](https://www.spigotmc.org/resources/factionsuuid.1035/)**
 > NO DOWNLOAD COMMAND
@@ -545,6 +599,7 @@
 %factionsuuid_faction_deaths%
 %factionsuuid_faction_maxvaults%
 ```
+----
 
 - ### **Factions relation placeholders**
 > NO DOWNLOAD COMMAND
@@ -554,6 +609,7 @@
 %rel_factions_relation_color%
 ```
 **NOTE:** These placeholders works with FactionsUUID and MCore all you need is downloading the expansion of the plugin you're using. if you're using these placeholders in DeluxeChat you need to enable this option "relation_placeholders_enabled: true" you can find that in the config.
+----
 
 - ### **[FunnyGuilds](https://github.com/FunnyGuilds/FunnyGuilds)**
 > NO DOWNLOAD COMMAND
@@ -587,6 +643,7 @@
 %funnyguilds_gtop-x%
 %funnyguilds_ptop-x%
 ```
+----
 
 - ### **GAListener**
 > NO DOWNLOAD COMMAND
@@ -594,6 +651,7 @@
 ```
 %galistener_votes%
 ```
+----
 
 - ### **[GangsPlus](https://www.spigotmc.org/resources/gangs.2604/)**
 > /papi ecloud download GangsPlus
@@ -616,6 +674,7 @@
 %gangsplus_gang_deaths%
 %gangsplus_gang_kdr%
 ```
+----
 
 - ### **[GemsEconomy](https://www.spigotmc.org/resources/gemseconomy.19655/)**
 > /papi ecloud download GemsEconomy
@@ -624,6 +683,7 @@
 %gemseconomy_balance%
 %gemseconomy_balance_formatted%
 ```
+----
 
 - ### **[Guilds](https://www.spigotmc.org/resources/guilds-1-7-1-12-thermos-kcauldron-supported.48920/)**
 > /papi ecloud download Guilds
@@ -637,6 +697,7 @@
 %guilds_role%
 %guilds_tier%
 ```
+----
 
 - ### **[Heroes](https://www.spigotmc.org/resources/heroes.305/)**
 > /papi ecloud download Heroes
@@ -659,6 +720,7 @@
 %heroes_party_size%
 %heroes_party_leader%
 ```
+----
 
 - ### **[HoloBlock](https://www.spigotmc.org/resources/%E2%99%9B-holoblock-%E2%99%9B-1-8-8-1-12-x-%E2%9C%94.43192/)**
 > NO DOWNLOAD COMMAND
@@ -674,6 +736,7 @@
 %holoblock_isCustomSkin:<player>%
 %holoblock_isItemLine:<player>%
 ```
+----
 
 - ### **[Hugs](https://www.spigotmc.org/resources/hugs.39722/)**
 > NO DOWNLOAD COMMAND
@@ -683,6 +746,7 @@
 %hugs_player_total_given%
 %hugs_player_total_received%
 ```
+----
 
 - ### **[IslandRate | ASkyBlock Addon](https://www.spigotmc.org/resources/islandrate-askyblock-addon.53519/)**
 > NO DOWNLOAD COMMAND
@@ -693,6 +757,7 @@
 %islandrate_total_ratings_server%
 %islandrate_total_ratings_player%
 ```
+----
 
 - ### **[IslandRate | AcidIsland Addon](https://www.spigotmc.org/resources/acidislandrate-acidisland-addon.54913/)**
 > NO DOWNLOAD COMMAND
@@ -703,6 +768,7 @@
 %acidislandrate_total_ratings_server%
 %acidislandrate_total_ratings_player%
 ```
+----
 
 - ### **IslandWorld**
 > NO DOWNLOAD COMMAND
@@ -715,6 +781,7 @@
 %islandworld_can_build%
 %islandworld_in_party%
 ```
+----
 
 - ### **[Jobs Reborn](https://www.spigotmc.org/resources/jobs-reborn.4216/)**
 >  /papi ecloud download Jobs
@@ -750,6 +817,7 @@
 %jobs_name_<jobname/number>%
 %jobs_short_name_<jobname/number>%
 ```
+----
 
 - ### **[KillStats](http://dev.bukkit.org/bukkit-plugins/killstats-v1-0/)**
 > /papi ecloud download KillStats
@@ -764,6 +832,7 @@
 %killstats_kdr%
 %killstats_kdrrank%
 ```
+----
 
 - ### **[Kingdoms+](https://www.spigotmc.org/resources/kingdoms-battle-for-land-might-and-glory-1-8-8-1-12-2.11833/)**
 > NO DOWNLOAD COMMAND
@@ -778,6 +847,7 @@
 %kingdoms_king%
 %kingdoms_rank%
 ```
+----
 
 - ### **[LeaderHeads](https://www.spigotmc.org/resources/leaderheads.2079/)**
 > /papi ecloud download LeaderHeads
@@ -786,6 +856,7 @@
 %leaderheads_player_<leaderboard type>_#%
 %leaderheads_score_<leaderboard type>_#%
 ```
+----
 
 - ### **[LegendQuest](https://www.spigotmc.org/resources/legendquest-rpg.2120/)**
 > NO DOWNLOAD COMMAND
@@ -821,6 +892,7 @@
 %legendquest_wismod%
 %legendquest_chrmod%
 ```
+----
 
 - ### **[LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/)**
 > /papi ecloud download LuckPerms
@@ -844,6 +916,7 @@
 %luckperms_suffix%
 %luckperms_meta_<meta key>%
 ```
+----
 
 - ### **LWC**
 > NO DOWNLOAD COMMAND
@@ -851,6 +924,7 @@
 ```
 %lwc_locks%
 ```
+----
 
 - ### **[]()**
 > 
