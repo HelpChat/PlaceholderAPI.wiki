@@ -46,4 +46,4 @@ softdepend: [PlaceholderAPI]
 ```
 
 ## Adding placeholders to PlaceholderAPI
-**Note**: If you are not including placeholders from within the dependency, you probably want to create a placeholder expansion. A guide on how to create placeholder expansions can be found [[here|Making-a-own-expansion]]!
+**Note**: If you are not including placeholders from within the dependency, you probably want to create a placeholder expansion. A guide on how to create placeholder expansions can be found [[here|making-a-own-expansion]]!
