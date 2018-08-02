@@ -1,6 +1,6 @@
 Here are frequently asked questions about stuff related to PlaceholderAPI.
 
-## Placeholder [placeholder] doesn't show
+## It only shows %placeholder% and not the variable
 Make sure, that you've tried the following steps:  
 - You downloaded the extension with `/papi ecloud download [extension]`  
 A list of available extensions and their placeholders can be found [[here|Placeholders]]!
