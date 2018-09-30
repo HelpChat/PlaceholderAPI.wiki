@@ -98,7 +98,7 @@ public class ExamplePlugin extends JavaPlugin implements Listener {
         /*
          * We register the EventListeneres here.
          * Since all events are in the main class (this class), we simply use "this"
-        */
+         */
         Bukkit.getPluginManager().registerEvents(this, this);
 
         if(Bukkit.getPluginManager().getPlugin("PlaceholderAPI") != null) {
@@ -157,7 +157,7 @@ public class MyPlaceholderExtension extends EZPlaceholderHook {
          * %<placeholder identifier>_<anything you define below>%
          * The placeholder identifier can be anything you want, as long as it isn't already registered by
          * another plugin.
-        */
+         */
         super(myPlugin, "exampleplugin");
         
         // This is to access our main class below
@@ -209,7 +209,7 @@ public class ExamplePlugin extends JavaPlugin {
         /*
          * We register the EventListeneres here.
          * Since all events are in the main class (this class), we simply use "this"
-        */
+         */
         Bukkit.getPluginManager().registerEvents(this, this);
 
         if(Bukkit.getPluginManager().getPlugin("PlaceholderAPI") != null) {
@@ -245,7 +245,7 @@ public class JoinExample extends JavaPlugin implements Listener {
             /*
              * We register the EventListeneres here, when PlaceholderAPI is installed.
              * Since all events are in the main class (this class), we simply use "this"
-            */
+             */
             Bukkit.getPluginManager().registerEvents(this, this);
         } else {
             throw new RuntimeException("Could not find PlaceholderAPI!! Plugin can not work without it!");
@@ -278,6 +278,89 @@ public class ExamplePlugin extends JavaPlugin {
     public void onEnable(){
         if(Bukkit.getPluginManager().getPlugin("PlaceholderAPI") != null) {
             // Your register-code here
+        }
+    }
+}
+```
+
+Now to create the expansion you simply have to create a class, that extends the `PlaceholderExpansion`.  
+For more info, [[click here|Making-an-own-expansion]].  
+```java
+package at.helpch;
+
+import me.clip.placeholderapi.expansion.PlaceholderExpansion;
+import org.bukkit.Bukkit;
+import org.bukkit.entity.Player;
+
+public class ExampleExpansion extends PlaceholderExpansion {
+
+    /*
+     * The identifier, shouldn't contain any _ or %
+     */
+    public String getIdentifier() {
+        return "exampleplugin";
+    }
+
+    public String getPlugin() {
+        return null;
+    }
+
+    /*
+     * The author of the Placeholder
+     * This cannot be null
+     */
+    public String getAuthor() {
+        return "HelpChat";
+    }
+
+    /*
+     * Same with #getAuthor() but for version
+     * This cannot be null
+     */
+
+    public String getVersion() {
+        return "OurOwnVersion";
+    }
+
+    /*
+     * Use this method to setup placeholders
+     * This is somewhat similar to EZPlaceholderhook
+     */
+    public String onPlaceholderRequest(Player player, String identifier) {
+        // Placeholder: %exampleplugin_online_players%
+        if(identifier.equalsIgnoreCase("online_players")){
+            return String.valueOf(Bukkit.getOnlinePlayers().size());
+        }
+  
+        // We check if the player is null (not online) before any player-related placeholder
+        if(player == null){
+            return "";
+        }
+  
+        // Placeholder: %exampleplugin_player_name%
+        if(identifier.equalsIgnoreCase("player_name")){
+            return player.getName();
+        }
+        
+        // We return null, if an invalid placeholder was called.
+        return null;
+    }
+}
+```
+
+After that is done, we simply register our PlaceholderExpansion-class:  
+```java
+package at.helpch.placeholderapiexample;
+
+import org.bukkit.Bukkit;
+import org.bukkit.plugin.java.JavaPlugin;
+
+public class ExamplePlugin extends JavaPlugin {
+    
+    @Override
+    public void onEnable(){
+        if(Bukkit.getPluginManager().getPlugin("PlaceholderAPI") != null) {
+            new ExampleExpansion().register();
         }
     }
 }
