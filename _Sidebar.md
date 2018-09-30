@@ -1,5 +1,4 @@
-![](https://www.spigotmc.org/attachments/icon2-png.323866/)
-
+![](https://www.spigotmc.org/attachments/icon2-png.323866/)  
 **[[Main page|Home]]**
 
 ### Setup
