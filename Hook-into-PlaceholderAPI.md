@@ -18,7 +18,7 @@ To import PlaceholderAPI, simply add the following code to your **pom.xml**
         <dependency>
          <groupId>me.clip</groupId>
           <artifactId>placeholderapi</artifactId>
-          <version>2.8.7</version>
+          <version>LATEST</version>
          <scope>provided</scope>
         </dependency>
     </dependencies>
