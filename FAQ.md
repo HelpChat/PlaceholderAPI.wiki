@@ -12,4 +12,4 @@ If it still doesn't work after some time, go to [api.extendedclip.com/all](https
 After that, go to `/plugins/PlaceholderAPI/expansions` and put the downloaded jar there.
 
 ## How can other plugins use my placeholders with PlaceholderAPI?
-A tutorial can be found [here](https://www.spigotmc.org/wiki/hooking-into-placeholderapi/)!
+A tutorial can be found [[here|Hook into PlaceholderAPI]]!
