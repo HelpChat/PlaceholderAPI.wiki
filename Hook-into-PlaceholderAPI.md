@@ -152,7 +152,8 @@ public class MyPlaceholderExtension extends EZPlaceholderHook {
     private ExamplePlugin myPlugin;
     
     public MyPlaceholderExtension(ExamplePlugin myPlugin) {
-        /* This is the plugin that is registering the placeholders and the identifier for it them.
+        /*
+         * This is the plugin that is registering the placeholders and the identifier for it them.
          * The format for placeholders is this:
          * %<placeholder identifier>_<anything you define below>%
          * The placeholder identifier can be anything you want, as long as it isn't already registered by
