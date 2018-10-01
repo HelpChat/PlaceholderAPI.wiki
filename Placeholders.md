@@ -196,7 +196,7 @@ A download-command for the extenion can be found at the area of the placeholder.
 
 ***
 
-- ### **[AcidIsland](https://www.spigotmc.org/resources/acidisland.581/)** 
+- ### **[AcidIsland](https://www.spigotmc.org/resources/581/)** 
 > /papi ecloud download AcidIsland  
 
 
@@ -211,7 +211,7 @@ A download-command for the extenion can be found at the area of the placeholder.
 ```
 ----
 
-- ### **[Advanced Abilities](https://www.spigotmc.org/resources/advanced-abilities.21983/)**
+- ### **[Advanced Abilities](https://www.spigotmc.org/resources/21983/)**
 > NO DOWNLOAD COMAND  
 
 ```
@@ -220,7 +220,7 @@ A download-command for the extenion can be found at the area of the placeholder.
 ```
 ----
 
-- ### **[AdvancedCustomMenu+](https://www.spigotmc.org/resources/advancedcustommenu.47945/)**
+- ### **[AdvancedCustomMenu+](https://www.spigotmc.org/resources/47945/)**
 > NO DOWNLOAD COMAND  
 
 ```
@@ -230,7 +230,7 @@ A download-command for the extenion can be found at the area of the placeholder.
 ```
 ----
 
-- ### **[Animated Menu](https://www.spigotmc.org/resources/animated-menu.4690/)**
+- ### **[Animated Menu](https://www.spigotmc.org/resources/4690/)**
 > NO DOWNLOAD COMAND  
 
 **( [] = optional )**  
@@ -246,7 +246,7 @@ A download-command for the extenion can be found at the area of the placeholder.
 ```
 ----
 
-- ### **[ASkyBlock](https://www.spigotmc.org/resources/askyblock.1220/)**
+- ### **[ASkyBlock](https://www.spigotmc.org/resources/1220/)**
 > /papi ecloud download ASkyBlock
 
 ```
@@ -261,7 +261,7 @@ A download-command for the extenion can be found at the area of the placeholder.
 ```
 ----
 
-- ### **[ASkyBlock/AcidIsland Island Border](https://www.spigotmc.org/resources/askyblock-acidisland-island-border.56320)**
+- ### **[ASkyBlock/AcidIsland Island Border](https://www.spigotmc.org/resources/56320)**
 > NO DOWNLOAD COMAND 
 
 ```
@@ -269,7 +269,7 @@ A download-command for the extenion can be found at the area of the placeholder.
 ```
 ----
 
-- ### **[AutoRank](https://www.spigotmc.org/resources/autorank.3239/)**
+- ### **[AutoRank](https://www.spigotmc.org/resources/3239/)**
 > /papi ecloud download AutoRank
 
 ```
@@ -283,7 +283,7 @@ A download-command for the extenion can be found at the area of the placeholder.
 ```
 ----
 
-- ### **[AutoSell](https://www.spigotmc.org/resources/autosell.2157/)**
+- ### **[AutoSell](https://www.spigotmc.org/resources/2157/)**
 > /papi ecloud download AutoSell
 
 ```
@@ -300,7 +300,7 @@ A download-command for the extenion can be found at the area of the placeholder.
 ```
 ----
 
-- ### **[BattleLevels](https://www.spigotmc.org/resources/battlelevels.2218/)**
+- ### **[BattleLevels](https://www.spigotmc.org/resources/2218/)**
 > NO DOWNLOAD COMMAND
 
 ```
@@ -318,7 +318,7 @@ A download-command for the extenion can be found at the area of the placeholder.
 ```
 ----
 
-- ### **[BeautyQuests](https://www.spigotmc.org/resources/beautyquests.39255/)**
+- ### **[BeautyQuests](https://www.spigotmc.org/resources/39255/)**
 > NO DOWNLOAD COMMAND
 
 ```
@@ -329,7 +329,7 @@ A download-command for the extenion can be found at the area of the placeholder.
 ```
 ----
 
-- ### **[BlockQuest](https://www.spigotmc.org/resources/blockquest-animations-mysql-support-and-particles-free-open-source.32729/)**
+- ### **[BlockQuest](https://www.spigotmc.org/resources/32729/)**
 > NO DOWNLOAD COMMAND
 
 ```
@@ -339,7 +339,7 @@ A download-command for the extenion can be found at the area of the placeholder.
 ```
 ----
 
-- ### **[CarlTheCreeper](https://www.spigotmc.org/resources/carlthecreeper-high-quality-reward-plugin.18008/)**
+- ### **[CarlTheCreeper](https://www.spigotmc.org/resources/18008/)**
 > NO DOWNLOAD COMMAND
 
 ```
@@ -348,7 +348,7 @@ A download-command for the extenion can be found at the area of the placeholder.
 ```
 ----
 
-- ### **[ChatColor+](https://www.spigotmc.org/resources/chatcolor.1546/)**
+- ### **[ChatColor+](https://www.spigotmc.org/resources/1546/)**
 > NO DOWNLOAD COMMAND 
 
 ```
@@ -357,7 +357,7 @@ A download-command for the extenion can be found at the area of the placeholder.
 ```
 ----
 
-- ### **[ChatColor+ Premium](https://www.spigotmc.org/resources/chatcolor-premium.54093/)**
+- ### **[ChatColor+ Premium](https://www.spigotmc.org/resources/54093/)**
 > NO DOWNLOAD COMMAND 
 
 ```
@@ -374,7 +374,7 @@ A download-command for the extenion can be found at the area of the placeholder.
 ```
 ----
 
-- ### **[ChatReaction](https://www.spigotmc.org/resources/chatreaction.3748/)**
+- ### **[ChatReaction](https://www.spigotmc.org/resources/3748/)**
 > /papi ecloud download ChatReaction
 
 ```
@@ -382,7 +382,7 @@ A download-command for the extenion can be found at the area of the placeholder.
 ```
 ----
 
-- ### **[CheckNameHistory](https://www.spigotmc.org/resources/checknamehistory.3768/)**
+- ### **[CheckNameHistory](https://www.spigotmc.org/resources/3768/)**
 > /papi ecloud download CheckNameHistory
 
 ```
@@ -391,7 +391,7 @@ A download-command for the extenion can be found at the area of the placeholder.
 ```
 ----
 
-- ### **[Clans-API for Spigot/Clan tag in chat](https://www.spigotmc.org/resources/clans-api-for-spigot-clan-tag-in-chat.31547/)**
+- ### **[Clans-API for Spigot/Clan tag in chat](https://www.spigotmc.org/resources/31547/)**
 > NO DOWNLOAD COMMAND 
 
 ```
@@ -400,7 +400,7 @@ A download-command for the extenion can be found at the area of the placeholder.
 ```
 ----
 
-- ### **[Clans](https://www.spigotmc.org/resources/clans-clan-system-full-gui-commands.34696/)**
+- ### **[Clans](https://www.spigotmc.org/resources/34696/)**
 > NO DOWNLOAD COMMAND 
 
 ```
@@ -415,7 +415,7 @@ A download-command for the extenion can be found at the area of the placeholder.
 ```
 ----
 
-- ### **[CombatLogX](https://www.spigotmc.org/resources/combatlogx.31689/)**
+- ### **[CombatLogX](https://www.spigotmc.org/resources/31689/)**
 > NO DOWNLOAD COMMAND 
 
 ```
@@ -425,7 +425,7 @@ A download-command for the extenion can be found at the area of the placeholder.
 ```
 ----
 
-- ### **[Compassance](https://www.spigotmc.org/resources/compassance-personalized-action-bar-no-longer-supported.18327/)**
+- ### **[Compassance](https://www.spigotmc.org/resources/18327/)**
 > NO DOWNLOAD COMMAND 
 
 ```
@@ -438,7 +438,7 @@ A download-command for the extenion can be found at the area of the placeholder.
 ```
 ----
 
-- ### **[CraftConomy](https://www.spigotmc.org/resources/craftconomy.2395/)**
+- ### **[CraftConomy](https://www.spigotmc.org/resources/2395/)**
 > /papi ecloud download CraftConomy
 
 **([] = Optional)**
@@ -454,7 +454,7 @@ Example: `%craftconomy_YourCurrency_@10%` returns 100 YourCurrency, if the playe
 This can be used in plugins, that require a integer. (e.g. DeluxeMenus)
 ----
 
-- ### **[CraftingStore.net](https://www.spigotmc.org/resources/craftingstore-net-free-minecraft-donation-system.31331/)**
+- ### **[CraftingStore.net](https://www.spigotmc.org/resources/31331/)**
 > NO DOWNLOAD COMMAND 
 
 ```
@@ -474,7 +474,7 @@ This can be used in plugins, that require a integer. (e.g. DeluxeMenus)
 ```
 ----
 
-- ### **[DeliveryMan](https://www.spigotmc.org/resources/1-9-1-8-delivery-man-cheap-easy-fast.14131/)**
+- ### **[DeliveryMan](https://www.spigotmc.org/resources/14131/)**
 > NO DOWNLOAD COMMAND 
 
 ```
@@ -484,7 +484,7 @@ This can be used in plugins, that require a integer. (e.g. DeluxeMenus)
 ```
 ----
 
-- ### **[DeluxePM](https://www.spigotmc.org/resources/deluxepm.52599/)**
+- ### **[DeluxePM](https://www.spigotmc.org/resources/52599/)**
 > /papi ecloud download DeluxePM
 
 ```
@@ -492,7 +492,7 @@ This can be used in plugins, that require a integer. (e.g. DeluxeMenus)
 ```
 ----
 
-- ### **[DeluxeTags](https://www.spigotmc.org/resources/deluxetags.4390/)**
+- ### **[DeluxeTags](https://www.spigotmc.org/resources/4390/)**
 /papi ecloud download DeluxeTags
 
 ```
@@ -503,7 +503,7 @@ This can be used in plugins, that require a integer. (e.g. DeluxeMenus)
 ```
 ----
 
-- ### **[Denizen](https://www.spigotmc.org/resources/denizen.21039/)**
+- ### **[Denizen](https://www.spigotmc.org/resources/21039/)**
 > NO DOWNLOAD COMMAND 
 
 ```
@@ -511,7 +511,7 @@ This can be used in plugins, that require a integer. (e.g. DeluxeMenus)
 ```
 ----
 
-- ### **[DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/)**
+- ### **[DiscordSRV](https://www.spigotmc.org/resources/18494/)**
 > NO DOWNLOAD COMMAND 
 
 ```
@@ -576,7 +576,7 @@ This can be used in plugins, that require a integer. (e.g. DeluxeMenus)
 ```
 ----
 
-- ### **[essCore](https://www.spigotmc.org/resources/esscore.37766/)**
+- ### **[essCore](https://www.spigotmc.org/resources/37766/)**
 > NO DOWNLOAD COMMAND 
 
 ```
@@ -611,7 +611,7 @@ This can be used in plugins, that require a integer. (e.g. DeluxeMenus)
 ```
 ----
 
-- ### **[EZBlocks](https://www.spigotmc.org/resources/ezblocks.1499/)**
+- ### **[EZBlocks](https://www.spigotmc.org/resources/1499/)**
 > /papi ecloud download EZBlocks
 
 ```
@@ -619,7 +619,7 @@ This can be used in plugins, that require a integer. (e.g. DeluxeMenus)
 ```
 ----
 
-- ### **[EZPrestige](https://www.spigotmc.org/resources/ezprestige.1794/)**
+- ### **[EZPrestige](https://www.spigotmc.org/resources/1794/)**
 > /papi ecloud download EZPrestige
 
 ```
@@ -630,7 +630,7 @@ This can be used in plugins, that require a integer. (e.g. DeluxeMenus)
 ```
 ----
 
-- ### **[EZRanksPro](https://www.spigotmc.org/resources/ezrankspro.10731/)**
+- ### **[EZRanksPro](https://www.spigotmc.org/resources/10731/)**
 > /papi ecloud download EZRanksPro
 
 ```
@@ -655,7 +655,7 @@ This can be used in plugins, that require a integer. (e.g. DeluxeMenus)
 ```
 ----
 
-- ### **[Factions MCore](https://www.spigotmc.org/resources/factions.1900/)**
+- ### **[Factions MCore](https://www.spigotmc.org/resources/1900/)**
 > /papi ecloud download Factions
 
 ```
@@ -672,7 +672,7 @@ This can be used in plugins, that require a integer. (e.g. DeluxeMenus)
 ```
 ----
 
-- ### **[FactionsUUID](https://www.spigotmc.org/resources/factionsuuid.1035/)**
+- ### **[FactionsUUID](https://www.spigotmc.org/resources/1035/)**
 > NO DOWNLOAD COMMAND
 
 ```
@@ -766,7 +766,7 @@ This can be used in plugins, that require a integer. (e.g. DeluxeMenus)
 ```
 ----
 
-- ### **[GangsPlus](https://www.spigotmc.org/resources/gangs.2604/)**
+- ### **[GangsPlus](https://www.spigotmc.org/resources/2604/)**
 > /papi ecloud download GangsPlus
 
 ```
@@ -789,7 +789,7 @@ This can be used in plugins, that require a integer. (e.g. DeluxeMenus)
 ```
 ----
 
-- ### **[GemsEconomy](https://www.spigotmc.org/resources/gemseconomy.19655/)**
+- ### **[GemsEconomy](https://www.spigotmc.org/resources/19655/)**
 > /papi ecloud download GemsEconomy
 
 ```
@@ -798,7 +798,7 @@ This can be used in plugins, that require a integer. (e.g. DeluxeMenus)
 ```
 ----
 
-- ### **[Guilds](https://www.spigotmc.org/resources/guilds-1-7-1-12-thermos-kcauldron-supported.48920/)**
+- ### **[Guilds](https://www.spigotmc.org/resources/48920/)**
 > /papi ecloud download Guilds
 
 ```
@@ -812,7 +812,7 @@ This can be used in plugins, that require a integer. (e.g. DeluxeMenus)
 ```
 ----
 
-- ### **[Heroes](https://www.spigotmc.org/resources/heroes.305/)**
+- ### **[Heroes](https://www.spigotmc.org/resources/305/)**
 > /papi ecloud download Heroes
 
 ```
@@ -835,7 +835,7 @@ This can be used in plugins, that require a integer. (e.g. DeluxeMenus)
 ```
 ----
 
-- ### **[HoloBlock](https://www.spigotmc.org/resources/%E2%99%9B-holoblock-%E2%99%9B-1-8-8-1-12-x-%E2%9C%94.43192/)**
+- ### **[HoloBlock](https://www.spigotmc.org/resources/43192/)**
 > NO DOWNLOAD COMMAND
 
 ```
@@ -861,7 +861,7 @@ This can be used in plugins, that require a integer. (e.g. DeluxeMenus)
 ```
 ----
 
-- ### **[IslandRate | ASkyBlock Addon](https://www.spigotmc.org/resources/islandrate-askyblock-addon.53519/)**
+- ### **[IslandRate (ASkyBlock Addon)](https://www.spigotmc.org/resources/53519/)**
 > NO DOWNLOAD COMMAND
 
 ```
@@ -872,7 +872,7 @@ This can be used in plugins, that require a integer. (e.g. DeluxeMenus)
 ```
 ----
 
-- ### **[IslandRate | AcidIsland Addon](https://www.spigotmc.org/resources/acidislandrate-acidisland-addon.54913/)**
+- ### **[IslandRate (AcidIsland Addon)](https://www.spigotmc.org/resources/54913/)**
 > NO DOWNLOAD COMMAND
 
 ```
@@ -896,7 +896,7 @@ This can be used in plugins, that require a integer. (e.g. DeluxeMenus)
 ```
 ----
 
-- ### **[Jobs Reborn](https://www.spigotmc.org/resources/jobs-reborn.4216/)**
+- ### **[Jobs Reborn](https://www.spigotmc.org/resources/4216/)**
 >  /papi ecloud download Jobs
 
 ```
@@ -947,7 +947,7 @@ This can be used in plugins, that require a integer. (e.g. DeluxeMenus)
 ```
 ----
 
-- ### **[Kingdoms+](https://www.spigotmc.org/resources/kingdoms-battle-for-land-might-and-glory-1-8-8-1-12-2.11833/)**
+- ### **[Kingdoms+](https://www.spigotmc.org/resources/11833/)**
 > NO DOWNLOAD COMMAND
 
 ```
@@ -962,7 +962,7 @@ This can be used in plugins, that require a integer. (e.g. DeluxeMenus)
 ```
 ----
 
-- ### **[LeaderHeads](https://www.spigotmc.org/resources/leaderheads.2079/)**
+- ### **[LeaderHeads](https://www.spigotmc.org/resources/2079/)**
 > /papi ecloud download LeaderHeads
 
 ```
@@ -971,7 +971,7 @@ This can be used in plugins, that require a integer. (e.g. DeluxeMenus)
 ```
 ----
 
-- ### **[LegendQuest](https://www.spigotmc.org/resources/legendquest-rpg.2120/)**
+- ### **[LegendQuest](https://www.spigotmc.org/resources/2120/)**
 > NO DOWNLOAD COMMAND
 
 ```
@@ -1007,7 +1007,7 @@ This can be used in plugins, that require a integer. (e.g. DeluxeMenus)
 ```
 ----
 
-- ### **[LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/)**
+- ### **[LuckPerms](https://www.spigotmc.org/resources/28140/)**
 > /papi ecloud download LuckPerms
 
 ```
@@ -1344,7 +1344,7 @@ This can be used in plugins, that require a integer. (e.g. DeluxeMenus)
 ```
 ----
 
-- ### **[SellAll](https://www.spigotmc.org/resources/1221/update?update=14980)**
+- ### **[SellAll](https://www.spigotmc.org/resources/1221/)**
 > NO DOWNLOAD COMMAND
 
 ```
