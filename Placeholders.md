@@ -65,8 +65,8 @@ A download-command for the extenion can be found at the area of the placeholder.
 - **[[Hugs|Placeholders#hugs]]**
 
 ## **I**
-- **[[IslandRate (ASkyBlock Addon)|Placeholders#islandrate--askyblock-addon]]**
-- **[[IslandRate (AcidIsland Addon)|Placeholders#islandrate--acidisland-addon]]**
+- **[[IslandRate (ASkyBlock Addon)|Placeholders#islandrate-askyblock-addon]]**
+- **[[IslandRate (AcidIsland Addon)|Placeholders#islandrate-acidisland-addon]]**
 - **[[IslandWorld|Placeholders#islandworld]]**
 
 ## **J**
@@ -83,114 +83,72 @@ A download-command for the extenion can be found at the area of the placeholder.
 - **[[LWC|Placeholders#lwc]]**
 
 ## **M**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
+- **[[Marriage (Reloaded)|Placeholders#marriage-reloaded]]**
+- **[[MarriageMaster|Placeholders#marriagemaster]]**
+- **[[McInfected|Placeholders#mcinfected]]**
+- **[[McInfected-Ranks|Placeholders#mcinfected-ranks]]**
+- **[[McMMO|Placeholders#mcmmo]]**
+- **[[MineCrates|Placeholders#minecrates]]**
+- **[[MobHunting|Placeholders#mobhunting]]**
+- **[[MySQLTokens|Placeholders#mysqltokens]]**
 
 ## **N**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
+- **[[Nicky|Placeholders#nicky]]**
+- **[[Nicknamer|Placeholders#nicknamer]]**
 
 ## **O**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
+- **[[OnTime|Placeholders#ontime]]**
 
 ## **P**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
+- **[[PlayTime|Placeholders#playtime]]**
+- **[[PlayerPoints|Placeholders#playerpoints]]**
+- **[[PlotSquared|Placeholders#plotsquared]]**
+- **[[PointsAPI|Placeholders#pointsapi]]**
+- **[[PremiumVanish|Placeholders#premiumvanish]]**
+- **[[PrisonMines|Placeholders#prisonmines]]**
+- **[[ProQuest|Placeholders#proquest]]**
+- **[[pvpstats|Placeholders#pvpstats]]**
 
 ## **Q**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
+- **[[QuickSell|Placeholders#quicksell]]**
 
 ## **R**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
+- **[[RedProtect|Placeholders#redprotect]]**
+- **[[RoyalCommands|Placeholders#royalcommands]]**
+- **[[ReferralSystem|Placeholders#referralsystem]]**
+- **[[Rankup|Placeholders#rankup]]**
 
 ## **S**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
+- **[[SellAll|Placeholders#sellall]]**
+- **[[SimpleClans|Placeholders#simpleclans]]**
+- **[[SimpleCoinsAPI|Placeholders#simplecoinsapi]]**
+- **[[SimpleKillTracker|Placeholders#simplekilltracker]]**
+- **[[SimplePrefix|Placeholders#simpleprefix]]**
+- **[[Simple Suffix|Placeholders#simple-suffix]]**
+- **[[SkillAPI|Placeholders#skillapi]]**
+- **[[SkywarsReloaded|Placeholders#skywarsreloaded]]**
+- **[[SQLPerms|Placeholders#sqlperms]]**
+- **[[SQLTokens|Placeholders#sqltokens]]**
+- **[[SuperbVote|Placeholders#superbvote]]**
+- **[[SuperCredits|Placeholders#supercredits]]**
 
 ## **T**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
+- **[[TokenEnchant|Placeholders#tokenenchant]]**
+- **[[TokenManager|Placeholders#tokenmanager]]**
+- **[[Towny|Placeholders#towny]]**
 
 ## **U**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
+- **[[USkyBlock|Placeholders#uskyblock]]**
+- **[[UltimateChat|Placeholders#ultimatechat]]**
+- **[[UltimateVotes|Placeholders#ultimatevotes]]**
+- **[[UnityGen|Placeholders#unitygen]]**
 
 ## **V**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
-- **[[|Placeholders#]]**
+- **[[Vault|Placeholders#vault]]**
+  - [[Economy|Placeholders#economy]]
+  - [[Permissions|Placeholders#permissions]]
+- **[[VoteParty|Placeholders#voteparty]]**
+- **[[VoteRoulette|Placeholders#voteroulette]]**
 
 
 
@@ -1239,16 +1197,18 @@ This can be used in plugins, that require a integer. (e.g. DeluxeMenus)
 - ### **[PrisonMines](https://www.spigotmc.org/resources/4046/)**
 > /papi ecloud download PrisonMines
 
+Mine-specific placeholders (For a single mine)
 ```
-# Mine-specific placeholders (For a single mine)
 %prisonmines_blocks_mined_<mine name>%
 %prisonmines_percent_mined_<mine name>%
 %prisonmines_percent_left_<mine name>%
 %prisonmines_time_until_reset_<mine name>%
 %prisonmines_has_timed_reset_<mine name>%
 %prisonmines_has_percentage_reset_<mine name>%
+```
 
-# Player-specific placeholder (Gets mine at the current location)
+Player-specific placeholder (Gets mine at the current location)
+```
 %prisonmines_name%
 %prisonmines_blocks_mined%
 %prisonmines_percent_mined%
@@ -1390,6 +1350,14 @@ This can be used in plugins, that require a integer. (e.g. DeluxeMenus)
 ```
 ----
 
+- ### **[SimpleCoinsAPI](https://www.spigotmc.org/resources/simplecoins-api.1432/)**
+> NO DOWNLOAD COMMAND
+
+```
+%simplecoinsapi_coins%
+```
+----
+
 - ### **[SimpleKillTracker](https://www.spigotmc.org/resources/17651/)**
 > NO DOWNLOAD COMMAND
 
@@ -1397,34 +1365,6 @@ This can be used in plugins, that require a integer. (e.g. DeluxeMenus)
 %simplekilltracker_kills%
 %simplekilltracker_deaths%
 %simplekilltracker_kdr%
-```
-----
-
-- ### **[SkywarsReloaded](https://www.spigotmc.org/resources/3796/)**
-> NO DOWNLOAD COMMAND
-
-```
-%skywarsreloaded_score%
-%skywarsreloaded_wins%
-%skywarsreloaded_kills%
-%skywarsreloaded_deaths%
-%skywarsreloaded_games%
-%skywarsreloaded_games_played%
-%skywarsreloaded_map_name%
-%skywarsreloaded_selected_kit%
-%skywarsreloaded_blocks%
-%skywarsreloaded_timevote%
-%skywarsreloaded_time_vote%
-%skywarsreloaded_opvote%
-%skywarsreloaded_op_vote%
-```
-----
-
-- ### **[SimpleCoinsAPI](https://www.spigotmc.org/resources/simplecoins-api.1432/)**
-> NO DOWNLOAD COMMAND
-
-```
-%simplecoinsapi_coins%
 ```
 ----
 
@@ -1461,7 +1401,10 @@ This can be used in plugins, that require a integer. (e.g. DeluxeMenus)
 %skillapi_skill_message_<skillName>%
 %skillapi_skill_type_<skillName>%
 %skillapi_skill_req_<skillName>%
+```
+
 The following placeholders are the same as above but instead of specifying the skillName, you can specify a number from 1- <amount of skills a player has> which will show the information related to the players 1st, 2nd, 3rd skill and so on...
+```
 %skillapi_player_skill_points_<#>%
 %skillapi_player_skill_level_<#>%
 %skillapi_player_skill_levelreq_<#>%
@@ -1471,6 +1414,26 @@ The following placeholders are the same as above but instead of specifying the s
 %skillapi_player_skill_type_<#>%
 %skillapi_player_skill_can_autolevel_<#>%
 %skillapi_player_skill_can_cast_<#>%
+```
+----
+
+- ### **[SkywarsReloaded](https://www.spigotmc.org/resources/3796/)**
+> NO DOWNLOAD COMMAND
+
+```
+%skywarsreloaded_score%
+%skywarsreloaded_wins%
+%skywarsreloaded_kills%
+%skywarsreloaded_deaths%
+%skywarsreloaded_games%
+%skywarsreloaded_games_played%
+%skywarsreloaded_map_name%
+%skywarsreloaded_selected_kit%
+%skywarsreloaded_blocks%
+%skywarsreloaded_timevote%
+%skywarsreloaded_time_vote%
+%skywarsreloaded_opvote%
+%skywarsreloaded_op_vote%
 ```
 ----
 
