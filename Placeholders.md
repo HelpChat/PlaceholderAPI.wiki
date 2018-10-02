@@ -2,6 +2,12 @@
 This is a list of all available placeholders.  
 A download-command for the extenion can be found at the area of the placeholder.
 
+[[PAPI-placeholders|Placeholders#papi-placeholders-1]]
+----
+
+
+[[Plugin-placeholders|Placeholders#plugin-placeholders-1]]
+----
 ## **A**
 - **[[AcidIsland|Placeholders#acidisland]]**
 - **[[Advanced Abilities|Placeholders#advanced-abilities]]**
@@ -153,6 +159,341 @@ A download-command for the extenion can be found at the area of the placeholder.
 
 
 ***
+## PAPI-placeholders
+This placeholders are from PlaceholderAPI and don't require any additional plugin to function (unless mentioned).
+
+- ### **BungeeCord**
+> /papi ecloud download Bungee
+
+Allows you to show, how many players are online on the entire network, or just on a specific server.
+
+```
+%bungee_total%
+%bungee_<servername>%
+```
+----
+
+- ### **Javascript**
+> /papi ecloud download Javascript
+
+Gives you a way, to use javascript, to give a different output, depending on conditions.
+
+```
+%javascript_<your placeholder identifier>%
+```
+----
+
+- ### **ListPlayers**
+> /papi ecloud download ListPlayers
+
+Lists players with a certain permission or in a certain world... 'nuf said.
+
+```
+%listplayers_with_perm_<permission>%
+%listplayers_in_world_<worldname>%
+```
+----
+
+- ### **OtherPlayer**
+> /papi ecloud download OtherPlayer
+
+Lets you get placeholders for other players. (Not the one that triggers the action)
+
+```
+%otherplayer_displayname_<player>%
+%otherplayer_gamemode_<player>%
+%otherplayer_hasperm_<player>_perm_<permission.string>%
+%otherplayer_haspotioneffect_<player>_effect_<effect_name>%
+%otherplayer_health_<player>%
+%otherplayer_hunger_<player>%
+%otherplayer_iteminhand_<player>%
+%otherplayer_ip_<player>%
+%otherplayer_level_<player>%
+%otherplayer_locx_<player>%
+%otherplayer_locy_<player>%
+%otherplayer_locz_<player>%
+%otherplayer_oxygen_<player>%
+%otherplayer_spells_<player>%
+%otherplayer_uuid_<player>%
+%otherplayer_world_<player>%
+```
+----
+
+- ### **Pinger**
+> /papi ecloud download Pinger
+
+Lets you ping a server through a IP or domain (with port), to check the online-status and to receive some information.  
+The placeholders have a "warmup" time of around one or two minutes after installing the expansion.  
+
+**Note**: This placeholders have a seperate update-delay in the config.yml of PlaceholderAPI
+
+Replace `testplugins.com:25565` with your own server/ip.
+```
+%pinger_gameversion_testplugins.com:25565%
+%pinger_version_testplugins.com:25565%
+%pinger_online_testplugins.com:25565%
+%pinger_isonline_testplugins.com:25565%
+%pinger_max_testplugins.com:25565%
+%pinger_players_testplugins.com:25565%
+%pinger_motd_testplugins.com:25565%
+%pinger_pingversion_testplugins.com:25565%
+```
+`%pinger_online_testplugins.com:25565%` and `%pinger_isonline_testplugins.com:25565%` do the exact same thing.
+
+----
+
+- ### **Player**
+> /papi ecloud download Player
+
+Gives you various placeholders for the player, that triggers the action.
+
+```
+%player_timestamp%
+%player_server%
+%player_name%
+%player_displayname%
+%player_uuid%
+%player_gamemode%
+%player_x%
+%player_y%
+%player_z%
+%player_world%
+%player_is_op%
+%player_bed_x%
+%player_bed_y%
+%player_bed_z%
+%player_bed_world%
+%player_ip%
+%player_allow_flight%
+%player_can_pickup_items%
+%player_compass_x%
+%player_compass_y%
+%player_compass_z%
+%player_compass_world%
+%player_has_permission_<permission>%
+%player_custom_name%
+%player_exp%
+%player_exp_to_level%
+%player_total_exp%
+%player_level%
+%player_first_join_date%
+%player_fly_speed%
+%player_food_level%
+%player_health%
+%player_max_health%
+%player_health_scale%
+%player_item_in_hand%
+%player_last_damage%
+%player_max_air%
+%player_remaining_air%
+%player_no_damage_ticks%
+%player_max_no_damage_ticks%
+%player_time%
+%player_time_offset%
+%player_saturation%
+%player_sleep_ticks%
+%player_walk_speed%
+%player_ticks_lived%
+%player_seconds_lived%
+%player_minutes_lived%
+%player_ping%
+%player_ping_<playername>%
+%player_hasitem-mat:<MATERIAL>-amt:<amount>-data:<data value>%
+%player_has_empty_slot%
+%player_world_time_12%
+%player_world_time_24%
+```
+----
+
+- ### **Plugin**
+> /papi ecloud download Plugin
+
+Returns information about the specified plugin.
+
+```
+%plugin_isenabled_<plugin name>%
+%plugin_isdisabled_<plugin name>%
+%plugin_exists_<plugin name>%
+
+
+```
+----
+
+- ### **RedisBungee**
+> /papi ecloud download RedisBungee
+
+Same like the BungeeCord-placeholders, but for RedisBungee
+
+```
+%redisbungee_total%
+%redisbungee_<servername>%
+```
+----
+
+- ### **ScoreboardObjectives**
+> /papi ecloud download ScoreboardObjectives
+
+Get info from a scoreboard objective.
+
+```
+%objective_score_<obj-name>%
+%objective_score_<obj-name>_[otherEntry]%
+```
+**Note**: `[otherEntry]` can be another player name, Offline Player name, or non-player Entry
+
+----
+
+- ### **Server**
+> /papi ecloud download Server
+
+Lets you get information of the server.
+
+```
+%server_online%
+%server_max_players%
+%server_unique_joins%
+%server_uptime%
+%server_ram_used%
+%server_ram_free%
+%server_ram_total%
+%server_ram_max%
+%server_tps%
+%server_online_<world>%
+%server_countdown_<SimpleDateFormat>_<time>% ex. %server_countdown_MM/dd/yyyy-HH:mm_10/11/2019-06:30%
+```
+You can use the following placeholders for the SimpleDateFormat (They are case-sensitve):
+- `d` for day
+- `M` for month
+- `y` for year
+- `s` for seconds
+- `m` for minutes
+- `H` for hours
+
+The out will look different, depending on how many letters you use.  
+Example: `MM` turns into `01` while `MMM` turns into `Jan` (If the month is january).  
+
+More info can be found here: http://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html
+
+----
+
+- ### **Sound**
+> /papi ecloud download Sound
+
+Plays a sound, when parsed.
+
+This placeholder is for the player, that triggers the action.
+```
+%sound_<sound>-<volume>-<pitch>%
+```
+
+This placeholder is for all players on the server.
+```
+%sound_all_<sound>-<volume>-<pitch>%
+```
+----
+
+- ### **Statistic**
+> /papi ecloud download Statistic
+
+Gives you a lot of statistics...
+
+For specific blocks, items, entities, ...
+```
+%statistic_mine_block_<material>%
+%statistic_use_item_<Item Material>%
+%statistic_break_item_<Item Material>%
+%statistic_craft_item_<Item Material>%
+%statistic_kill_entity_<MobType>%
+%statistic_entity_killed_by_<MobType>%
+```
+
+Other statistics
+```
+%statistic_mine_block%
+%statistic_use_item%
+%statistic_break_item%
+%statistic_craft_item%
+%statistic_ticks_played%
+%statistic_seconds_played%
+%statistic_minutes_played%
+%statistic_hours_played%
+%statistic_days_played%
+%statistic_time_played%
+%statistic_seconds_played_remaining%
+%statistic_minutes_played_remaining%
+%statistic_hours_played_remaining%
+%statistic_days_played_remaining%
+%statistic_animals_bred%
+%statistic_armor_cleaned%
+%statistic_banner_cleaned%
+%statistic_beacon_interacted%
+%statistic_boat_one_cm%
+%statistic_brewingstand_interaction%
+%statistic_cake_slices_eaten%
+%statistic_cauldron_filled%
+%statistic_cauldron_used%
+%statistic_chest_opened%
+%statistic_climb_one_cm%
+%statistic_crafting_table_interaction%
+%statistic_crouch_one_cm%
+%statistic_damage_dealt%
+%statistic_damage_taken%
+%statistic_deaths%
+%statistic_dispenser_inspected%
+%statistic_dive_one_cm%
+%statistic_drop%
+%statistic_dropper_inspected%
+%statistic_enderchest_opened%
+%statistic_fall_one_cm%
+%statistic_fish_caught%
+%statistic_flower_potted%
+%statistic_fly_one_cm%
+%statistic_furnace_interaction%
+%statistic_hopper_inspected%
+%statistic_horse_one_cm%
+%statistic_item_enchanted%
+%statistic_jump%
+%statistic_junk_fished%
+%statistic_leave_game%
+%statistic_join_game%
+%statistic_minecart_one_cm%
+%statistic_noteblock_played%
+%statistic_noteblock_tuned%
+%statistic_pig_one_cm%
+%statistic_player_kills%
+%statistic_record_played%
+%statistic_sprint_one_cm%
+%statistic_swim_one_cm%
+%statistic_talked_to_villager%
+%statistic_time_since_death%
+%statistic_ticks_since_death%
+%statistic_seconds_since_death%
+%statistic_minutes_since_death%
+%statistic_hours_since_death%
+%statistic_days_since_death%
+%statistic_traded_with_villager%
+%statistic_trapped_chest_triggered%
+%statistic_walk_one_cm%
+%statistic_sleep_in_bed%
+%statistic_sneak_time%
+%statistic_aviate_one_cm%
+```
+----
+
+- ### **TrueFalse**
+> /papi ecloud download TrueFalse
+
+Returns true or false, depending on what placeholder you use... Yeah I know...
+
+```
+%truefalse_true%
+%truefalse_false%
+```
+
+***
+## Plugin-placeholders
+This placeholders require the corresponding plugin to work.  
+**The developer of the plugin is responsible for the placeholders to work!**
 
 - ### **[AcidIsland](https://www.spigotmc.org/resources/581/)** 
 > /papi ecloud download AcidIsland  
