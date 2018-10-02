@@ -4,19 +4,19 @@ A download-command for the extenion can be found at the area of the placeholder.
 
 [[PAPI-placeholders|Placeholders#papi-placeholders-1]]
 ----
-- **[[BungeeCord|Placeholders#bungeecord]]
-- **[[Javascript|Placeholders#javascript]]
-- **[[ListPlayers|Placeholders#listplayers]]
-- **[[OtherPlayer|Placeholders#otherplayer]]
-- **[[Pinger|Placeholders#pinger]]
-- **[[Player|Placeholders#player]]
-- **[[Plugin|Placeholders#plugin]]
-- **[[RedisBungee|Placeholders#redisbungee]]
-- **[[ScoreboardObjectives|Placeholders#scoreboardobjectives]]
-- **[[Server|Placeholders#server]]
-- **[[Sound|Placeholders#sound]]
-- **[[Statistic|Placeholders#statistic]]
-- **[[TrueFalse|Placeholders#truefalse]]
+- **[[BungeeCord|Placeholders#bungeecord]]**
+- **[[Javascript|Placeholders#javascript]]**
+- **[[ListPlayers|Placeholders#listplayers]]**
+- **[[OtherPlayer|Placeholders#otherplayer]]**
+- **[[Pinger|Placeholders#pinger]]**
+- **[[Player|Placeholders#player]]**
+- **[[Plugin|Placeholders#plugin]]**
+- **[[RedisBungee|Placeholders#redisbungee]]**
+- **[[ScoreboardObjectives|Placeholders#scoreboardobjectives]]**
+- **[[Server|Placeholders#server]]**
+- **[[Sound|Placeholders#sound]]**
+- **[[Statistic|Placeholders#statistic]]**
+- **[[TrueFalse|Placeholders#truefalse]]**
 
 [[MVdW placeholders|Placeholders#mvdw-placeholders-1]]
 ----
