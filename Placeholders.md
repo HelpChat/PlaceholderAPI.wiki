@@ -4,7 +4,22 @@ A download-command for the extenion can be found at the area of the placeholder.
 
 [[PAPI-placeholders|Placeholders#papi-placeholders-1]]
 ----
+- **[[BungeeCord|Placeholders#bungeecord]]
+- **[[Javascript|Placeholders#javascript]]
+- **[[ListPlayers|Placeholders#listplayers]]
+- **[[OtherPlayer|Placeholders#otherplayer]]
+- **[[Pinger|Placeholders#pinger]]
+- **[[Player|Placeholders#player]]
+- **[[Plugin|Placeholders#plugin]]
+- **[[RedisBungee|Placeholders#redisbungee]]
+- **[[ScoreboardObjectives|Placeholders#scoreboardobjectives]]
+- **[[Server|Placeholders#server]]
+- **[[Sound|Placeholders#sound]]
+- **[[Statistic|Placeholders#statistic]]
+- **[[TrueFalse|Placeholders#truefalse]]
 
+[[MVdW placeholders|Placeholders#mvdw-placeholders-1]]
+----
 
 [[Plugin-placeholders|Placeholders#plugin-placeholders-1]]
 ----
@@ -155,8 +170,6 @@ A download-command for the extenion can be found at the area of the placeholder.
   - [[Permissions|Placeholders#permissions]]
 - **[[VoteParty|Placeholders#voteparty]]**
 - **[[VoteRoulette|Placeholders#voteroulette]]**
-
-
 
 ***
 ## PAPI-placeholders
@@ -488,6 +501,18 @@ Returns true or false, depending on what placeholder you use... Yeah I know...
 ```
 %truefalse_true%
 %truefalse_false%
+```
+
+***
+## MVdW Placeholders
+> /papi ecloud download MVdW
+
+Lets you use placeholders from [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/11182/).  
+MVdWPlaceholderAPI and one of **[Maxims plugins](https://www.spigotmc.org/resources/2691/)**, that use it, are required!  
+A list of his placeholders can be found [here](https://www.spigotmc.org/wiki/mvdw-placeholders/)
+
+```
+%mvdw_<placeholder without {}>%
 ```
 
 ***
