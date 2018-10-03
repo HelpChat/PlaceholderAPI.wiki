@@ -1,6 +1,7 @@
 # \### WORK IN PROGRESS \### #
 This is a list of all available placeholders.  
-A download-command for the extenion can be found at the area of the placeholder.
+A download-command for the extenion can be found at the area of the placeholder.  
+If at the place of the download-command is `NO DOWNLOAD COMMAND`, then it does mean, that the placeholders are hard-coded into the plugin.
 
 [[PAPI-placeholders|Placeholders#papi-placeholders-1]]
 ----
