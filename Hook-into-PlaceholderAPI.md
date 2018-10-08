@@ -39,16 +39,26 @@ If you use IntelliJ, do the following steps:
 4. Select the PlaceholderAPI.jar
 
 ### Set PlaceholderAPI as (soft)depend
-Next step is going to your plugin.yml and add PlaceholderAPI as a depend or softdepend, depending on if it is optional or not.
+Next step is to go to your plugin.yml and add PlaceholderAPI as a depend or softdepend, depending (no pun intended) on if it is optional or not.
 
-**Example**:
+**Example Softdepend**:
 ```yaml
 name: ExamplePlugin
 version: 1.0
 author: author
 main: your.main.path.here
 
-softdepend: [PlaceholderAPI]
+softdepend: [PlaceholderAPI] # This is used, if your plugin works without PlaceholderAPI.
+```
+
+**Example Depend**:
+```yaml
+name: ExamplePlugin
+version: 1.0
+author: author
+main: your.main.path.here
+
+depend: [PlaceholderAPI] # If your plugin requires PlaceholderAPI, to work, use this.
 ```
 
 ## Adding placeholders to PlaceholderAPI
