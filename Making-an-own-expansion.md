@@ -30,7 +30,8 @@ import org.bukkit.entity.Player;
 
 /*
  * This class will automatically register as a placeholder expansion
- * when a jar including this class is added to the /plugins/placeholderapi/expansions/ folder
+ * when a jar including this class is added to the
+ * /plugins/placeholderapi/expansions/ folder
  */
 public class ExampleExpansion extends PlaceholderExpansion {
 
@@ -38,7 +39,8 @@ public class ExampleExpansion extends PlaceholderExpansion {
      * This method should always return true unless we
      * have a dependency we need to make sure is on the server
      * for our placeholders to work!
-     * This expansion does not require a dependency so we will always return true
+     * This expansion does not require a dependency so we will always
+     * return true
      */
     @Override
     public boolean canRegister() {
@@ -55,7 +57,8 @@ public class ExampleExpansion extends PlaceholderExpansion {
 
     /*
      * The placeholder identifier should go here
-     * This is what tells PlaceholderAPI to call our onPlaceholderRequest method to obtain
+     * This is what tells PlaceholderAPI to call our onPlaceholderRequest
+     * method to obtain
      * a value if a placeholder starts with our identifier.
      * This must be unique and can not contain % or _
      */
@@ -65,9 +68,10 @@ public class ExampleExpansion extends PlaceholderExpansion {
     }
 
     /*
-     * if an expansion requires another plugin as a dependency, the proper name of the dependency should
-     * go here. Set this to null if your placeholders do not require another plugin be installed on the server
-     * for them to work
+     * if an expansion requires another plugin as a dependency, the proper
+     * name of the dependency should go here.
+     * Set this to null if your placeholders do not require another plugin
+     * to be installed on the server for them to work.
      */
     @Override
     public String getPlugin() {
@@ -84,7 +88,8 @@ public class ExampleExpansion extends PlaceholderExpansion {
     }
 
     /*
-     * This is the method called when a placeholder with our identifier is found and needs a value
+     * This is the method called when a placeholder with our
+     * identifier is found and needs a value
      * We specify the value identifier in this method
      */
     @Override
@@ -121,7 +126,8 @@ import org.bukkit.entity.Player;
 
 /*
  * This class will automatically register as a placeholder expansion
- * when a jar including this class is added to the /plugins/placeholderapi/expansions/ folder
+ * when a jar including this class is added to the
+ * /plugins/placeholderapi/expansions/ folder
  */
 public class ExampleExpansion extends PlaceholderExpansion {
 
@@ -136,8 +142,9 @@ public class ExampleExpansion extends PlaceholderExpansion {
     }
 
     /*
-     * We can optionally override this method if we need to initialize variables within this class if we need to
-     * or even if we have to do other checks to ensure the hook is properly setup.
+     * We can optionally override this method if we need to initialize
+     * variables within this class if we need to or even if we have to
+     * do other checks to ensure the hook is properly setup.
      */
     @Override
     public boolean register() {
@@ -149,13 +156,13 @@ public class ExampleExpansion extends PlaceholderExpansion {
         }
  
         /*
-         * "SomePlugin" does not have static methods to access its api so we must
-         * create set a variable to obtain access to it
+         * "SomePlugin" does not have static methods to access
+         * its api so we must create set a variable to obtain access to it
          */
         plugin = (SomePlugin) Bukkit.getPluginManager().getPlugin(getPlugin());
  
         /*
-         * if for some reason we can not get our variable, we should return false
+         * If for some reason the plugin isn't active (null), we return false
          */
         if (plugin == null) {
             return false;
@@ -177,8 +184,8 @@ public class ExampleExpansion extends PlaceholderExpansion {
 
     /*
      * The placeholder identifier should go here
-     * This is what tells PlaceholderAPI to call our onPlaceholderRequest method to obtain
-     * a value if a placeholder starts with our identifier.
+     * This is what tells PlaceholderAPI to call our onPlaceholderRequest
+     * method to obtain a value if a placeholder starts with our identifier.
      * This must be unique and can not contain % or _
      */
     @Override
@@ -187,12 +194,14 @@ public class ExampleExpansion extends PlaceholderExpansion {
     }
 
     /*
-     * if an expansion requires another plugin as a dependency, the proper name of the dependency should
-     * go here. Set this to null if your placeholders do not require another plugin be installed on the server
-     * for them to work
+     * if an expansion requires another plugin as a dependency, the proper
+     * name of the dependency should go here.
+     * Set this to null if your placeholders do not require another plugin
+     * to be installed on the server for them to work.
      * This is extremely important to set if you do have a dependency because
-     * if your dependency is not loaded when this hook is registered, it will be added to a cache to be
-     * registered when plugin: "getPlugin()" is enabled on the server.
+     * if your dependency is not loaded when this hook is registered, it will
+     * be added to a cache to be registered when plugin: "getPlugin()" is
+     * enabled on the server and that will cause issues.
      */
     @Override
     public String getPlugin() {
@@ -209,7 +218,8 @@ public class ExampleExpansion extends PlaceholderExpansion {
     }
 
     /*
-     * This is the method called when a placeholder with our identifier is found and needs a value
+     * This is the method called when a placeholder with our
+     * identifier is found and needs a value
      * We specify the value identifier in this method
      */
     @Override
