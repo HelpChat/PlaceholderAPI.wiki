@@ -169,11 +169,12 @@ public class MyPlaceholderExtension extends EZPlaceholderHook {
     
     public MyPlaceholderExtension(ExamplePlugin myPlugin) {
         /*
-         * This is the plugin that is registering the placeholders and the identifier for it them.
+         * We register and associate our plugin with an identifier.
          * The format for placeholders is this:
-         * %<placeholder identifier>_<anything you define below>%
+         * %<identifier>_<anything you define below>%
          * The placeholder identifier can be anything you want, as long as it isn't already registered by
          * another plugin.
+         * It also can't contain % or _
          */
         super(myPlugin, "exampleplugin");
         
@@ -334,7 +335,6 @@ public class ExampleExpansion extends PlaceholderExpansion {
      * Same with #getAuthor() but for version
      * This cannot be null
      */
-
     public String getVersion() {
         return "OurOwnVersion";
     }
