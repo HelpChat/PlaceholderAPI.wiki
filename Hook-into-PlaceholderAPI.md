@@ -32,6 +32,12 @@ Rightclick your project and choose "Properties -> Java Build Path".
 Click on "Add external jar" and add the PlaceholderAPI.jar ([Pluginpage](https://www.spigotmc.org/resources/placeholderapi.6245/)) to your project.  
 ![](https://img.extendedclip.com/02-23-16-11:50:21.png)
 
+If you use IntelliJ, do the following steps:  
+1. Click on **File** -> **Project Structure** (Ctrl + Alt + Shift + S on windows)
+2. Go to the tab **Modules**
+3. Click the **+** on the right side and choose **Library...** -> **Java**
+4. Select the PlaceholderAPI.jar
+
 ### Set PlaceholderAPI as (soft)depend
 Next step is going to your plugin.yml and add PlaceholderAPI as a depend or softdepend, depending on if it is optional or not.
 
