@@ -413,12 +413,12 @@ Gives you a lot of statistics...
 
 For specific blocks, items, entities, ...
 ```
-%statistic_mine_block_<material>%
-%statistic_use_item_<Item Material>%
-%statistic_break_item_<Item Material>%
-%statistic_craft_item_<Item Material>%
-%statistic_kill_entity_<MobType>%
-%statistic_entity_killed_by_<MobType>%
+%statistic_mine_block:<material>%
+%statistic_use_item:<Item Material>%
+%statistic_break_item:<Item Material>%
+%statistic_craft_item:<Item Material>%
+%statistic_kill_entity:<MobType>%
+%statistic_entity_killed_by:<MobType>%
 ```
 
 Other statistics
