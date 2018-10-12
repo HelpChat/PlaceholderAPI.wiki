@@ -373,8 +373,10 @@ Lets you get information of the server.
 %server_ram_max%
 %server_tps%
 %server_online_<world>%
-%server_countdown_<SimpleDateFormat>_<time>% ex. %server_countdown_MM/dd/yyyy-HH:mm_10/11/2019-06:30%
+%server_countdown_<SimpleDateFormat>_<time>%
 ```
+`<time>` is the date and time for the countdown. **It needs to match the `<SimpleDateTime>`**
+
 You can use the following placeholders for the SimpleDateFormat (They are case-sensitve):
 - `d` for day
 - `M` for month
@@ -383,7 +385,7 @@ You can use the following placeholders for the SimpleDateFormat (They are case-s
 - `m` for minutes
 - `H` for hours
 
-The out will look different, depending on how many letters you use.  
+The output of the SimpleDateTime will look different, depending on how many letters you use.  
 Example: `MM` turns into `01` while `MMM` turns into `Jan` (If the month is january).  
 
 More info can be found here: http://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html
@@ -497,7 +499,7 @@ Other statistics
 - ### **TrueFalse**
 > /papi ecloud download TrueFalse
 
-Returns true or false, depending on what placeholder you use... Yeah I know...
+Returns true or false, depending on what placeholder you use... And no, I don't know, why you need that.
 
 ```
 %truefalse_true%
@@ -558,7 +560,7 @@ This placeholders require the corresponding plugin to work.
 - ### **[Animated Menu](https://www.spigotmc.org/resources/4690/)**
 > NO DOWNLOAD COMAND  
 
-**( [] = optional )**  
+**([] = optional)**  
 ```
 %animatedmenu_motd_<ip>[_port]%  
 %animatedmenu_status_<ip>[_port]_<onlinemessage>_<offlinemessage>%  
@@ -916,6 +918,8 @@ This can be used in plugins, that require a integer. (e.g. DeluxeMenus)
 
 - ### **[Essentials](https://ci.ender.zone/job/EssentialsX/)**
 > /papi ecloud download Essentials
+
+This expansion works with both Essentials and EssentialsX (Second one is recommended).
 
 ```
 %essentials_is_teleport_enabled%
