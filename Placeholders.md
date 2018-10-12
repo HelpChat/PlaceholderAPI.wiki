@@ -110,13 +110,18 @@ If at the place of the download-command is `NO DOWNLOAD COMMAND`, then it does m
 - **[[McInfected|Placeholders#mcinfected]]**
 - **[[McInfected-Ranks|Placeholders#mcinfected-ranks]]**
 - **[[McMMO|Placeholders#mcmmo]]**
+- **[[MineCord|Placeholders#minecord]]**
 - **[[MineCrates|Placeholders#minecrates]]**
 - **[[MobHunting|Placeholders#mobhunting]]**
+- **[[Multiverse-Core|Placeholders#multiverse-core]]**
+- **[[MyCommand|Placeholders#mycommand]]**
+- **[[MyPet|Placeholders#mypet]]**
+- **[[MyPrefixSystem|Placeholders#myprefixsystem]]**
 - **[[MySQLTokens|Placeholders#mysqltokens]]**
 
 ## **N**
-- **[[Nicky|Placeholders#nicky]]**
 - **[[Nicknamer|Placeholders#nicknamer]]**
+- **[[Nicky|Placeholders#nicky]]**
 
 ## **O**
 - **[[OnTime|Placeholders#ontime]]**
@@ -129,7 +134,7 @@ If at the place of the download-command is `NO DOWNLOAD COMMAND`, then it does m
 - **[[PremiumVanish|Placeholders#premiumvanish]]**
 - **[[PrisonMines|Placeholders#prisonmines]]**
 - **[[ProQuest|Placeholders#proquest]]**
-- **[[pvpstats|Placeholders#pvpstats]]**
+- **[[PVP Stats|Placeholders#pvpstats]]**
 
 ## **Q**
 - **[[QuickSell|Placeholders#quicksell]]**
@@ -1437,6 +1442,18 @@ This expansion works with both Essentials and EssentialsX (Second one is recomme
 ```
 ----
 
+- ### **[Minecord](https://www.spigotmc.org/resources/44055/)**
+> NO DOWNLOAD COMMAND
+
+```
+%minecord_servers%
+%minecord_view%
+%minecord_name%
+%minecord_nickname%
+%minecord_uuid%
+```
+----
+
 - ### **[MineCrates](https://www.spigotmc.org/resources/4685/)**
 > /papi ecloud download MineCrates
 
@@ -1464,19 +1481,83 @@ This expansion works with both Essentials and EssentialsX (Second one is recomme
 ```
 ----
 
+- ### **[Multiverse-Core](https://www.spigotmc.org/resources/390/)**
+> /papi ecloud download multiverse
+
+```
+%multiverse_world_alias%
+%multiverse_world_all_property_names%
+%multiverse_world_generator%
+%multiverse_world_name%
+%multiverse_world_name_colored%
+%multiverse_world_permissible_name%
+%multiverse_world_time%
+%multiverse_world_animals_spawn_enabled%
+%multiverse_world_monsters_spawn_enabled%
+%multiverse_world_access_permission%
+%multiverse_world_adjust_spawn_enabled%
+%multiverse_world_allow_flight_enabled%
+%multiverse_world_auto_heal_enabled%
+%multiverse_world_auto_load_enabled%
+%multiverse_world_bed_respawn_enabled%
+%multiverse_world_color%
+%multiverse_world_currency%
+%multiverse_world_difficulty%
+%multiverse_world_environment%
+%multiverse_world_gamemode%
+%multiverse_world_hunger_enabled%
+%multiverse_world_player_limit%
+%multiverse_world_price%
+%multiverse_world_seed%
+%multiverse_world_style%
+%multiverse_world_type%
+```
+----
+
+- ### **[MyCommand](http://dev.bukkit.org/bukkit-plugins/mycommand/)**
+> NO DOWNLOAD COMMAND
+
+```
+%mycommand_playerdata_<variable_name>%
+```
+----
+
+- ### **[MyPet](https://www.spigotmc.org/resources/12725/)**
+> NO DOWNLOAD COMMAND
+
+```
+%mypet_name%
+%mypet_level%
+%mypet_exp%
+%mypet_type%
+%mypet_status%
+%mypet_health%
+%mypet_health_max%
+%mypet_saturation%
+%mypet_uuid%
+%mypet_skilltree_display%
+%mypet_skilltree_name%
+%mypet_world_group%
+%mypet_has_pet%
+```
+----
+
+- ### **[MyPrefixSystem](https://www.spigotmc.org/resources/46244/)**
+> NO DOWNLOAD COMMAND
+
+```
+%myprefixsystem_rank_name%
+%myprefixsystem_rank_prefix%
+%myprefixsystem_rank_suffix%
+%myprefixsystem_rank_color%
+```
+----
+
 - ### **MySQLTokens**
 > NO DOWNLOAD COMMAND
 
 ```
 %mysqltokens_tokens%
-```
-----
-
-- ### **[Nicky](https://www.spigotmc.org/resources/590/)**
-> /papi ecloud download Nicky
-
-```
-%nicky_nickname%
 ```
 ----
 
@@ -1487,6 +1568,23 @@ This expansion works with both Essentials and EssentialsX (Second one is recomme
 %nicknamer_has_nickname%
 %nicknamer_has_skin%
 %nicknamer_nickname%
+```
+----
+
+- ### **[NickReloaded](https://www.spigotmc.org/resources/46335/)**
+> NO DOWNLOAD COMMAND
+
+```
+%nickreloaded_nick%
+%nickreloaded_skin%
+```
+----
+
+- ### **[Nicky](https://www.spigotmc.org/resources/590/)**
+> /papi ecloud download Nicky
+
+```
+%nicky_nickname%
 ```
 ----
 
@@ -1604,7 +1702,7 @@ Player-specific placeholder (Gets mine at the current location)
 ```
 ----
 
-- ### **[pvpstats](http://dev.bukkit.org/bukkit-plugins/pvp-stats/)**
+- ### **[PVP Stats](http://dev.bukkit.org/bukkit-plugins/pvp-stats/)**
 > NO DOWNLOAD COMMAND
 
 ```
