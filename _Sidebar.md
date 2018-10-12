@@ -33,8 +33,8 @@
 + **[[MVdW placeholders|Placeholders#mvdw-placeholders-1]]**
 + **[[Plugin-placeholders|Placeholders#plugin-placeholders-1]]**
   + **[[A|Placeholders#a]]**
-  - [[AcidIsland|Placeholders#acidisland]]
-  - [[Advanced Abilities|Placeholders#advanced-abilities]]
+    - [[AcidIsland|Placeholders#acidisland]]
+    - [[Advanced Abilities|Placeholders#advanced-abilities]]
   + **[[B|Placeholders#b]]**
   + **[[C|Placeholders#c]]**
   + **[[D|Placeholders#d]]**
