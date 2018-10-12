@@ -167,9 +167,9 @@ If at the place of the download-command is `NO DOWNLOAD COMMAND`, then it does m
 - **[[SQLTokens|Placeholders#sqltokens]]**
 - **[[stTitles|Placeholders#sttitles]]**
 - **[[Statz|Placeholders#statz]]**
-- **[[SuperbVanish|Placeholders#superbvanish]]**
 - **[[SuperbVote|Placeholders#superbvote]]**
 - **[[SuperCredits|Placeholders#supercredits]]**
+- **[[SuperVanish|Placeholders#superbvanish]]**
 
 ## **T**
 - **[[TokenEnchant|Placeholders#tokenenchant]]**
@@ -2112,17 +2112,6 @@ The following placeholders are the same as above but instead of specifying the s
 ```
 ----
 
-- ### **[SuperVanish](https://www.spigotmc.org/resources/1331/)**
-> NO DOWNLOAD COMMANDS
-
-```
-%supervanish_isvanished%
-%supervanish_vanishedplayers%
-%supervanish_playercount%
-%supervanish_bungeeplayercount%
-```
-----
-
 - ### **[SuperbVote](https://www.spigotmc.org/resources/11626/)**
 > /papi ecloud download SuperbVote
 
@@ -2136,6 +2125,17 @@ The following placeholders are the same as above but instead of specifying the s
 
 ```
 %scredits_value%
+```
+----
+
+- ### **[SuperVanish](https://www.spigotmc.org/resources/1331/)**
+> NO DOWNLOAD COMMANDS
+
+```
+%supervanish_isvanished%
+%supervanish_vanishedplayers%
+%supervanish_playercount%
+%supervanish_bungeeplayercount%
 ```
 ----
 
