@@ -16,7 +16,7 @@
 **[[Expansion cloud]]**  
 **[[FAQ]]**  
 **[[Placeholders (WIP)|Placeholders]]**
-- [[PAPI-placeholders|Placeholders#papi-placeholders-1]]
+- **[[PAPI-placeholders|Placeholders#papi-placeholders-1]]**
   - [[BungeeCord|Placeholders#bungeecord]]
   - [[Javascript|Placeholders#javascript]]
   - [[ListPlayers|Placeholders#listplayer]]
@@ -30,9 +30,11 @@
   - [[Sound|Placeholders#sound]]
   - [[Statistic|Placeholders#statistic]]
   - [[TrueFalse|Placeholders#truefalse]]
-- [[MVdW placeholders|Placeholders#mvdw-placeholders-1]]
-- [[Plugin-placeholders|Placeholders#plugin-placeholders-1]]
-  - [[A|Placeholders#a]]
+- **[[MVdW placeholders|Placeholders#mvdw-placeholders-1]]**
+- **[[Plugin-placeholders|Placeholders#plugin-placeholders-1]]**
+  - **[[A|Placeholders#a]]**
+  - [[AcidIsland|Placeholders#acidisland]]
+  - [[Advanced Abilities|Placeholders#advanced-abilities]]
   - [[B|Placeholders#b]]
   - [[C|Placeholders#c]]
   - [[D|Placeholders#d]]
