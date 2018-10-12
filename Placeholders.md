@@ -121,12 +121,17 @@ If at the place of the download-command is `NO DOWNLOAD COMMAND`, then it does m
 
 ## **N**
 - **[[Nicknamer|Placeholders#nicknamer]]**
+- **[[NickReloaded|Placeholders#nickreloaded]]**
 - **[[Nicky|Placeholders#nicky]]**
 
 ## **O**
 - **[[OnTime|Placeholders#ontime]]**
+- **[[Outpost|Placeholders#outpost]]**
 
 ## **P**
+- **[[Parkour|Placeholders#parkour]]**
+- **[[Parties|Placeholders#parties]]**
+- **[[PixelVip|Placeholders#pixelvip]]**
 - **[[PlayTime|Placeholders#playtime]]**
 - **[[PlayerPoints|Placeholders#playerpoints]]**
 - **[[PlotSquared|Placeholders#plotsquared]]**
@@ -134,6 +139,7 @@ If at the place of the download-command is `NO DOWNLOAD COMMAND`, then it does m
 - **[[PremiumVanish|Placeholders#premiumvanish]]**
 - **[[PrisonMines|Placeholders#prisonmines]]**
 - **[[ProQuest|Placeholders#proquest]]**
+- **[[PVPLevels|Placeholders#pvplevels]]**
 - **[[PVP Stats|Placeholders#pvpstats]]**
 
 ## **Q**
@@ -153,9 +159,15 @@ If at the place of the download-command is `NO DOWNLOAD COMMAND`, then it does m
 - **[[SimplePrefix|Placeholders#simpleprefix]]**
 - **[[Simple Suffix|Placeholders#simple-suffix]]**
 - **[[SkillAPI|Placeholders#skillapi]]**
+- **[[Skript|Placeholders#skript]]**
+- **[[Skywars|Placeholders#skywars]]**
+- **[[Skywars X|Placeholders#skywars-x]]**
 - **[[SkywarsReloaded|Placeholders#skywarsreloaded]]**
 - **[[SQLPerms|Placeholders#sqlperms]]**
 - **[[SQLTokens|Placeholders#sqltokens]]**
+- **[[stTitles|Placeholders#sttitles]]**
+- **[[Statz|Placeholders#statz]]**
+- **[[SuperbVanish|Placeholders#superbvanish]]**
 - **[[SuperbVote|Placeholders#superbvote]]**
 - **[[SuperCredits|Placeholders#supercredits]]**
 
@@ -1610,6 +1622,73 @@ This expansion works with both Essentials and EssentialsX (Second one is recomme
 ```
 ----
 
+- ### **[Outpost](https://www.spigotmc.org/resources/38657/)**
+> NO DOWNLOAD COMMAND
+
+```
+%outpost_data_id_<outpost>%
+%outpost_data_name_<outpost>%
+%outpost_data_world_<outpost>%
+%outpost_data_region_<outpost>%
+%outpost_conqueror_owner_<outpost>%
+%outpost_conqueror_invader_<outpost>%
+%outpost_conqueror_percentage_<outpost>%
+%outpost_perks_money_<outpost>%
+%outpost_perks_exp_<outpost>%
+```
+----
+
+- ### **[Parkour](https://www.spigotmc.org/resources/23685/)**
+> /papi ecloud download Parkour
+
+```
+%parkour_last_played%
+%parkour_last_completed%
+%parkour_level%
+%parkour_rank%
+%parkour_parkoins%
+%parkour_course_record_<course>%
+%parkour_personal_best_<course>%
+%parkour_leader_<course>%
+%parkour_current_course%
+%parkour_current_course_record%
+%parkour_current_personal_best%
+%parkour_current_course_leader%
+%parkour_current_course_timer%
+%parkour_course_count%
+%parkour_player_count%
+%parkour_version%
+%parkour_topten_<course>_<position>%
+%parkour_toptenxcc_<course>_<position>%
+```
+----
+
+- ### **[Parties](https://www.spigotmc.org/resources/3709/)**
+> NO DOWNLOAD COMMAND
+
+```
+%parties_color_code%
+%parties_color_command%
+%parties_color_name%
+%parties_desc%
+%parties_kills%
+%parties_motd%
+%parties_party%
+%parties_rank_chat%
+%parties_rank_name%
+```
+----
+
+- ### **[PixelVip](https://www.spigotmc.org/resources/30438/)**
+> NO DOWNLOAD COMMAND
+
+```
+%pixelvip_expiration_millis%
+%pixelvip_expiration_desc%
+%pixelvip_active_vip%
+```
+----
+
 - ### **[PlayTime](https://www.spigotmc.org/resources/26016/)**
 > /papi ecloud download PlayTime
 
@@ -1699,6 +1778,24 @@ Player-specific placeholder (Gets mine at the current location)
 %proquests_progress_bar_<quest identifier>%
 %proquests_progress_<quest identifier>%
 %proquests_total_<quest identifier>%
+```
+----
+
+- ### **[PvPLevels](https://www.spigotmc.org/resources/20807/)**
+> NO DOWNLOAD COMMAND
+
+```
+%pvplevels_kills%
+%pvplevels_deaths%
+%pvplevels_xp%
+%pvplevels_level%
+%pvplevels_kdr%
+%pvplevels_killstreak%
+%pvplevels_xp_required%
+%pvplevels_xp_progress%
+%pvplevels_xp_progress_style%
+%pvplevels_prefix%
+%pvplevels_group%
 ```
 ----
 
@@ -1886,6 +1983,67 @@ The following placeholders are the same as above but instead of specifying the s
 ```
 ----
 
+- ### **[Skript](https://github.com/bensku/Skript)**
+> /papi ecloud download skript
+
+```
+%skript_<variable name>%
+```
+----
+
+- ### **[SkyWars](hhttps://www.spigotmc.org/resources/6525/)**
+> NO DOWNLOAD COMMAND
+
+```
+%skywars_coins%
+%skywars_stats_deaths%
+%skywars_stats_kills%
+%skywars_stats_wins%
+%skywars_stats_played%
+%skywars_stats_arrow_shot%
+%skywars_stats_arrow_hit%
+%skywars_stats_blocks_broken%
+%skywars_stats_blocks_placed%
+%skywars_stats_distance_walked%
+%skywars_stats_time_played%
+%skywars_glass%
+%skywars_arena_name%
+%skywars_arena_max_players%
+%skywars_arena_ingame_players%
+```
+----
+
+- ### **[SkyWars X](hhttps://www.spigotmc.org/resources/28120/)**
+> NO DOWNLOAD COMMAND
+
+```
+%skywars_players_count%
+%skywars_parties_count%
+%skywars_lobby_players_count%
+%skywars_arenas_count%
+%skywars_kits_count%
+%skywars_trails_count%
+%skywars_cages_count%
+%skywars_kills%
+%skywars_deaths%
+%skywars_wins%
+%skywars_modifier%
+%skywars_projectiles_launched%
+%skywars_projectiles_hit%
+%skywars_player_exp%
+%skywars_player_rank%
+%skywars_blocks_placed%
+%skywars_blocks_broken%
+%skywars_arena%
+%skywars_party_leader%
+%skywars_selected_kit%
+%skywars_selected_trail%
+%skywars_selected_cage%
+%skywars_selected_cage%
+%skywars_coins%
+```
+----
+
 - ### **[SkywarsReloaded](https://www.spigotmc.org/resources/3796/)**
 > NO DOWNLOAD COMMAND
 
@@ -1920,6 +2078,48 @@ The following placeholders are the same as above but instead of specifying the s
 
 ```
 %sqltokens_tokens%
+```
+----
+
+- ### **[Statz](https://www.spigotmc.org/resources/25969/)**
+> /papi ecloud download Statz
+
+```
+%statz_joins%
+%statz_deaths%
+%statz_blocks_broken%
+%statz_blocks_placed%
+%statz_damage_taken%
+%statz_distance_traveled%
+%statz_food_eaten%
+%statz_crafted_items%
+%statz_caught_items%
+%statz_players_killed%
+%statz_time_played%
+%statz_times_shorn%
+%statz_xp_gained%
+```
+----
+
+- ### **[stTitles](https://www.spigotmc.org/resources/8310/)**
+> NO DOWNLOAD COMMANDS
+
+```
+%sttitles_name%
+%sttitles_id%
+%sttitles_display%
+%sttitles_content%
+```
+----
+
+- ### **[SuperVanish](https://www.spigotmc.org/resources/1331/)**
+> NO DOWNLOAD COMMANDS
+
+```
+%supervanish_isvanished%
+%supervanish_vanishedplayers%
+%supervanish_playercount%
+%supervanish_bungeeplayercount%
 ```
 ----
 
