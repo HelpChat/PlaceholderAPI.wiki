@@ -54,6 +54,7 @@ If at the place of the download-command is `NO DOWNLOAD COMMAND`, then it does m
 
 ## **D**
 - **[[DeliveryMan|Placeholders#deliveryman]]**
+- **[[DeluxeChat|Placeholders#deluxechat]]**
 - **[[DeluxePM|Placeholders#deluxepm]]**
 - **[[DeluxeTags|Placeholders#deluxetags]]**
 - **[[Denize|Placeholders#denize]]**
@@ -825,6 +826,19 @@ This can be used in plugins, that require a integer. (e.g. DeluxeMenus)
 %deliveryman_prizes_all%
 %deliveryman_prizes_from:[menu id]%
 %deliveryman_has_prize:[menu id]:[prize id]%
+```
+----
+
+- ### **[DeluxeChat](https://www.spigotmc.org/resources/1277/)**
+> /papi ecloud download deluxechat
+
+```
+%deluxechat_is_pm_toggled%
+%deluxechat_pm_recipient%
+%deluxechat_social_spy_enabled%
+%deluxechat_is_pm_toggled%
+%deluxechat_pm_recipient%
+%deluxechat_social_spy_enabled%
 ```
 ----
 
