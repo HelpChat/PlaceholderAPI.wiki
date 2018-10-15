@@ -830,7 +830,7 @@ This can be used in plugins, that require a integer. (e.g. DeluxeMenus)
 ----
 
 - ### **[DeluxeChat](https://www.spigotmc.org/resources/1277/)**
-> /papi ecloud download deluxechat
+> /papi ecloud download DeluxeChat
 
 ```
 %deluxechat_is_pm_toggled%
