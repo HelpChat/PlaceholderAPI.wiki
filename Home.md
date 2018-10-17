@@ -16,8 +16,11 @@ It also has a list with all available placeholders (Work in progress).
 ### Other
 **[[Expansion cloud]]**  
 **[[FAQ]]**  
-**[[Placeholders (WIP)|Placeholders]]**
-+ **[[PAPI-placeholders|Placeholders#papi-placeholders-1]]**
+**[[Placeholders (WIP)|Placeholders]]**  
+(Click the arrows to expand)
+<details>
+  <summary> [[PAPI-placeholders|Placeholders#papi-placeholders-1]] </summary>
+
   - [[BungeeCord|Placeholders#bungeecord]]
   - [[Javascript|Placeholders#javascript]]
   - [[ListPlayers|Placeholders#listplayer]]
@@ -31,8 +34,11 @@ It also has a list with all available placeholders (Work in progress).
   - [[Sound|Placeholders#sound]]
   - [[Statistic|Placeholders#statistic]]
   - [[TrueFalse|Placeholders#truefalse]]
-+ **[[MVdW placeholders|Placeholders#mvdw-placeholders-1]]**
-+ **[[Plugin-placeholders|Placeholders#plugin-placeholders-1]]**
+  - [[MVdW placeholders|Placeholders#mvdw-placeholders-1]]
+</details>
+<details>
+  <summary> [[Plugin-placeholders|Placeholders#plugin-placeholders-1]] </summary>
+
   - [[A|Placeholders#a]]
   - [[B|Placeholders#b]]
   - [[C|Placeholders#c]]
@@ -55,3 +61,4 @@ It also has a list with all available placeholders (Work in progress).
   - [[T|Placeholders#t]]
   - [[U|Placeholders#u]]
   - [[V|Placeholders#v]]
+</details>
