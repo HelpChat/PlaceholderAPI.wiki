@@ -3,20 +3,22 @@
 
 ### Setup
 **[[Hook into PlaceholderAPI]]**
-* [[First steps|Hook-into-PlaceholderAPI#first-steps]]
-* [[Adding placeholders to PlaceholderAPI (deprecated)|Hook-into-PlaceholderAPI#adding-placeholders-to-placeholderapi]]
-* [[Using placeholders from PAPI in your plugin|Hook-into-PlaceholderAPI#using-placeholders-from-placeholderapi-in-your-plugin]]
-* [[Using PlaceholderExpansion to register placeholders in your local jar|Hook-into-PlaceholderAPI#using-placeholder-expansion-to-register-placeholders-in-your-local-jar]]
+- [[First steps|Hook-into-PlaceholderAPI#first-steps]]
+- [[Adding placeholders to PlaceholderAPI (deprecated)|Hook-into-PlaceholderAPI#adding-placeholders-to-placeholderapi]]
+- [[Using placeholders from PAPI in your plugin|Hook-into-PlaceholderAPI#using-placeholders-from-placeholderapi-in-your-plugin]]
+- [[Using PlaceholderExpansion to register placeholders in your local jar|Hook-into-PlaceholderAPI#using-placeholder-expansion-to-register-placeholders-in-your-local-jar]]
 
 **[[Making an seperate/own expansion|Making-an-own-expansion]]**
-* [[WITHOUT dependencies|Making-an-own-expansion#creating-an-expansion-without-extra-dependencies]]
-* [[WITH dependencies|Making-an-own-expansion#creating-an-expansion-with-extra-dependencies]]
+- [[WITHOUT dependencies|Making-an-own-expansion#creating-an-expansion-without-extra-dependencies]]
+- [[WITH dependencies|Making-an-own-expansion#creating-an-expansion-with-extra-dependencies]]
 
 ### Other
 **[[Expansion cloud]]**  
-**[[FAQ]]**  
-**[[Placeholders (WIP)|Placeholders]]**
-+ **[[PAPI-placeholders|Placeholders#papi-placeholders-1]]**
+**[[FAQ]]**
+**[[Placeholders (WIP)|Placeholders]]** (Click the arrows to expand)
+<details>
+  <summary> [[PAPI-placeholders|Placeholders#papi-placeholders-1]] </summary>
+
   - [[BungeeCord|Placeholders#bungeecord]]
   - [[Javascript|Placeholders#javascript]]
   - [[ListPlayers|Placeholders#listplayer]]
@@ -30,8 +32,11 @@
   - [[Sound|Placeholders#sound]]
   - [[Statistic|Placeholders#statistic]]
   - [[TrueFalse|Placeholders#truefalse]]
-+ **[[MVdW placeholders|Placeholders#mvdw-placeholders-1]]**
-+ **[[Plugin-placeholders|Placeholders#plugin-placeholders-1]]**
+  - [[MVdW placeholders|Placeholders#mvdw-placeholders-1]]
+</details>
+<details>
+  <summary> [[Plugin-placeholders|Placeholders#plugin-placeholders-1]] </summary>
+
   - [[A|Placeholders#a]]
   - [[B|Placeholders#b]]
   - [[C|Placeholders#c]]
@@ -54,3 +59,4 @@
   - [[T|Placeholders#t]]
   - [[U|Placeholders#u]]
   - [[V|Placeholders#v]]
+</details>
