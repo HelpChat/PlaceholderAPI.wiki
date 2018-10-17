@@ -18,8 +18,7 @@ If at the place of the download-command is `NO DOWNLOAD COMMAND`, then it does m
 - **[[Sound|Placeholders#sound]]**
 - **[[Statistic|Placeholders#statistic]]**
 - **[[TrueFalse|Placeholders#truefalse]]**
-
-[[MVdW placeholders|Placeholders#mvdw-placeholders-1]]
+- **[[MVdW placeholders|Placeholders#mvdw-placeholders-1]]**
 ----
 
 [[Plugin-placeholders|Placeholders#plugin-placeholders-1]]
@@ -525,7 +524,7 @@ Returns true or false, depending on what placeholder you use... And no, I don't 
 ```
 
 ***
-## MVdW Placeholders
+- ### **MVdW Placeholders**
 > /papi ecloud download MVdW
 
 Lets you use placeholders from [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/11182/).  
