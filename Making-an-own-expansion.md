@@ -92,8 +92,7 @@ public class ExampleExpansion extends PlaceholderExpansion {
      * identifier is found and needs a value
      * We specify the value identifier in this method
      */
-    @Override
-    public String onPlaceholderRequest(Player p, String identifier) {
+    public String onRequest(Player p, String identifier) {
 
         // %example_placeholder1%
         if (identifier.equals("placeholder1")) {
@@ -222,8 +221,7 @@ public class ExampleExpansion extends PlaceholderExpansion {
      * identifier is found and needs a value
      * We specify the value identifier in this method
      */
-    @Override
-    public String onPlaceholderRequest(Player p, String identifier) {
+    public String onRequest(Player p, String identifier) {
 
         if(p == null) {
             return "";
