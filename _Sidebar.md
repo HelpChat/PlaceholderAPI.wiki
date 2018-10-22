@@ -23,6 +23,8 @@
   - [[BungeeCord|Placeholders#bungeecord]]
   - [[Javascript|Placeholders#javascript]]
   - [[ListPlayers|Placeholders#listplayer]]
+  - [[Math|Placeholders#math]]
+  - [[MVdW placeholders|Placeholders#mvdw-placeholders]]
   - [[OtherPlayer|Placeholders#otherplayer]]
   - [[Pinger|Placeholders#pinger]]
   - [[Player|Placeholders#player]]
@@ -33,7 +35,6 @@
   - [[Sound|Placeholders#sound]]
   - [[Statistic|Placeholders#statistic]]
   - [[TrueFalse|Placeholders#truefalse]]
-  - [[MVdW placeholders|Placeholders#mvdw-placeholders-1]]
 </details>
 <details>
   <summary> [[Plugin-placeholders|Placeholders#plugin-placeholders-1]] </summary>
