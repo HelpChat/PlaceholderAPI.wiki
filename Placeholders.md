@@ -231,7 +231,8 @@ Lists players with a certain permission or in a certain world... 'nuf said.
 
 Lets you make simple or advanced calculations.  
 Placeholders are supported (You have to use `{}` instead of `%`).  
-Supports all calculations you can do with [EvalEx](https://github.com/uklimaschewski/EvalEx) with the exception of `%`.
+Supports all calculations you can do with [EvalEx](https://github.com/uklimaschewski/EvalEx) with the exception of `%`.  
+You have to use `[prc]` for using the `%` symbol.
 
 ```
 %math_<math expression>%
