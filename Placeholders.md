@@ -8,6 +8,8 @@ If at the place of the download-command is `NO DOWNLOAD COMMAND`, then it does m
 - **[[BungeeCord|Placeholders#bungeecord]]**
 - **[[Javascript|Placeholders#javascript]]**
 - **[[ListPlayers|Placeholders#listplayers]]**
+- **[[Math|Placeholders#math]]**
+- **[[MVdW placeholders|Placeholders#mvdw-placeholders]]**
 - **[[OtherPlayer|Placeholders#otherplayer]]**
 - **[[Pinger|Placeholders#pinger]]**
 - **[[Player|Placeholders#player]]**
@@ -18,7 +20,6 @@ If at the place of the download-command is `NO DOWNLOAD COMMAND`, then it does m
 - **[[Sound|Placeholders#sound]]**
 - **[[Statistic|Placeholders#statistic]]**
 - **[[TrueFalse|Placeholders#truefalse]]**
-- **[[MVdW placeholders|Placeholders#mvdw-placeholders-1]]**
 ----
 
 [[Plugin-placeholders|Placeholders#plugin-placeholders-1]]
@@ -222,6 +223,30 @@ Lists players with a certain permission or in a certain world... 'nuf said.
 ```
 %listplayers_with_perm_<permission>%
 %listplayers_in_world_<worldname>%
+```
+----
+
+- ### **Math**
+> /papi ecloud download Math
+
+Lets you make simple or advanced calculations.  
+Placeholders are supported (You have to use `{}` instead of `%`).  
+Supports all calculations you can do with [EvalEx](https://github.com/uklimaschewski/EvalEx) with the exception of `%`.
+
+```
+%math_<math expression>%
+```
+----
+
+- ### **MVdW Placeholders**
+> /papi ecloud download MVdW
+
+Lets you use placeholders from [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/11182/).  
+MVdWPlaceholderAPI and one of **[Maxims plugins](https://www.spigotmc.org/resources/2691/)**, that use it, are required!  
+A list of his placeholders can be found [here](https://www.spigotmc.org/wiki/mvdw-placeholders/)
+
+```
+%mvdw_<placeholder without {}>%
 ```
 ----
 
@@ -521,18 +546,6 @@ Returns true or false, depending on what placeholder you use... And no, I don't 
 ```
 %truefalse_true%
 %truefalse_false%
-```
-
-***
-- ### **MVdW Placeholders**
-> /papi ecloud download MVdW
-
-Lets you use placeholders from [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/11182/).  
-MVdWPlaceholderAPI and one of **[Maxims plugins](https://www.spigotmc.org/resources/2691/)**, that use it, are required!  
-A list of his placeholders can be found [here](https://www.spigotmc.org/wiki/mvdw-placeholders/)
-
-```
-%mvdw_<placeholder without {}>%
 ```
 
 ***
