@@ -14,7 +14,7 @@
 
 ### Other
 **[[Expansion cloud]]**  
-**[[FAQ]]**
+**[[FAQ]]**  
 **[[Placeholders (WIP)|Placeholders]]**  
 (Click the arrows to expand)
 <details>
