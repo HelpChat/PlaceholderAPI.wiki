@@ -2153,18 +2153,16 @@ The following placeholders are the same as above but instead of specifying the s
 %supervanish_playercount%
 %supervanish_bungeeplayercount%
 ```
-
 ----
 
-- ### **[Timed Rewards](https://www.spigotmc.org/resources/timed-rewards.34008/)**
+- ### **[Timed Rewards](https://www.spigotmc.org/resources/34008/)**
 > NO DOWNLOAD COMMANDS
 
 ```
-%trs_claimed_{reward}%
-%trs_time_remaining_{reward}%
-%trs_name_{reward}%
+%trs_claimed_<reward>%
+%trs_time_remaining_<reward>%
+%trs_name_<reward>%
 ```
-
 ----
 
 - ### **[TokenEnchant](https://www.spigotmc.org/resources/2287/)**
