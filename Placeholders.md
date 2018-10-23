@@ -19,7 +19,6 @@ If at the place of the download-command is `NO DOWNLOAD COMMAND`, then it does m
 - **[[Server|Placeholders#server]]**
 - **[[Sound|Placeholders#sound]]**
 - **[[Statistic|Placeholders#statistic]]**
-- **[[TrueFalse|Placeholders#truefalse]]**
 ----
 
 [[Plugin-placeholders|Placeholders#plugin-placeholders-1]]
@@ -536,17 +535,6 @@ Other statistics
 %statistic_sleep_in_bed%
 %statistic_sneak_time%
 %statistic_aviate_one_cm%
-```
-----
-
-- ### **TrueFalse**
-> /papi ecloud download TrueFalse
-
-Returns true or false, depending on what placeholder you use... And no, I don't know, why you need that.
-
-```
-%truefalse_true%
-%truefalse_false%
 ```
 
 ***
