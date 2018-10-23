@@ -1,4 +1,7 @@
-![](https://www.spigotmc.org/attachments/icon2-png.323866/)  
+<p align="center">
+  <img src="https://www.spigotmc.org/attachments/icon2-png.323866/" alt="PlaceholderAPI">
+</p>
+
 **[[Main page|Home]]**
 
 ### Setup
