@@ -172,7 +172,7 @@ If at the place of the download-command is `NO DOWNLOAD COMMAND`, then it does m
 - **[[SuperVanish|Placeholders#superbvanish]]**
 
 ## **T**
-- **[[Timed Rewards|Placeholders#timedrewards]]**
+- **[[Timed Rewards|Placeholders#timed-rewards]]**
 - **[[TokenEnchant|Placeholders#tokenenchant]]**
 - **[[TokenManager|Placeholders#tokenmanager]]**
 - **[[Towny|Placeholders#towny]]**
