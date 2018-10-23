@@ -2164,7 +2164,6 @@ The following placeholders are the same as above but instead of specifying the s
 %trs_time_remaining_{reward}%
 %trs_name_{reward}%
 ```
-----
 
 ----
 
