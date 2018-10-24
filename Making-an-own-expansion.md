@@ -3,7 +3,7 @@
 ## About
 PlaceholderAPI utilizes a .jar based module system which allows placeholders to be packaged in a .jar file and loaded/enabled dynamicly when the .jar for a specific set of placeholders is located within the `/PlaceholderAPI/expansions/` folder.  
 This system offers many benefits, including, but not limited to:
-- The core plugin of PlaceholderAPI is not dependent on any external resources aside from the Spigot API​
+- The core plugin of PlaceholderAPI is not dependent on any external resources aside from the Spigot API
 - The end user can choose which expansions are loaded / enabled, reducing memory usage and/or bloat​
 - If any placeholders break, the entire plugin does not break or require an update​
 - It is easier for maintainability.  
@@ -22,7 +22,7 @@ When you compile this class as a jar and add it to the `/PlaceholderAPI/expansio
 
 Here's an example-expansion, that doesn't require any dependencies:  
 ```java
-package at.helpchat.placeholderapi;
+package at.helpchat.placeholderapi.example;
 
 import me.clip.placeholderapi.expansion.PlaceholderExpansion;
 
@@ -31,81 +31,82 @@ import org.bukkit.entity.Player;
 /*
  * This class will automatically register as a placeholder expansion
  * when a jar including this class is added to the
- * /plugins/placeholderapi/expansions/ folder
+ * /plugins/PlaceholderAPI/expansions/ folder
  */
 public class ExampleExpansion extends PlaceholderExpansion {
 
-    /*
-     * This method should always return true unless we
-     * have a dependency we need to make sure is on the server
-     * for our placeholders to work!
-     * This expansion does not require a dependency so we will always
-     * return true
-     */
-    @Override
-    public boolean canRegister() {
-        return true;
+  /*
+   * This method should always return true unless we
+   * have a dependency we need to make sure is on the server
+   * for our placeholders to work!
+   * This expansion does not require a dependency so we will always
+   * return true
+   */
+  @Override
+  public boolean canRegister() {
+    return true;
+  }
+
+  /*
+   * The name of the person who created this expansion should go here
+   */
+  @Override
+  public String getAuthor() {
+    return "HelpChat";
+  }
+
+  /*
+   * The placeholder identifier should go here
+   * This is what tells PlaceholderAPI to call our onRequest
+   * method to obtain a value if a placeholder starts with
+   * our identifier.
+   * This must be unique and can not contain % or _
+   */
+  @Override
+  public String getIdentifier() {
+    return "example";
+  }
+
+  /*
+   * if an expansion requires another plugin as a dependency, the proper
+   * name of the dependency should go here.
+   * Set this to null if your placeholders do not require another plugin
+   * to be installed on the server for them to work.
+   */
+  @Override
+  public String getPlugin() {
+    return null;
+  }
+
+  /*
+   * This is the version of this expansion
+   * It doesn't need to be a number tho
+   */
+  @Override
+  public String getVersion() {
+    return "1.0.0";
+  }
+
+  /*
+   * This is the method called when a placeholder with our
+   * identifier is found and needs a value.
+   * We specify the value identifier in this method
+   */
+  public String onRequest(Player p, String identifier) {
+
+    // %example_placeholder1%
+    if(identifier.equals("placeholder1")) {
+      return "placeholder1 works";
     }
 
-    /*
-     * The name of the person who created this expansion should go here
-     */
-    @Override
-    public String getAuthor() {
-        return "HelpChat";
+    // %example_placeholder2%
+    if(identifier.equals("placeholder2")) {
+      return "placeholder2 works";
     }
 
-    /*
-     * The placeholder identifier should go here
-     * This is what tells PlaceholderAPI to call our onPlaceholderRequest
-     * method to obtain
-     * a value if a placeholder starts with our identifier.
-     * This must be unique and can not contain % or _
-     */
-    @Override
-    public String getIdentifier() {
-        return "example";
-    }
-
-    /*
-     * if an expansion requires another plugin as a dependency, the proper
-     * name of the dependency should go here.
-     * Set this to null if your placeholders do not require another plugin
-     * to be installed on the server for them to work.
-     */
-    @Override
-    public String getPlugin() {
-        return null;
-    }
-
-    /*
-     * This is the version of this expansion
-     * It doesn't need to be a number tho
-     */
-    @Override
-    public String getVersion() {
-        return "1.0.0";
-    }
-
-    /*
-     * This is the method called when a placeholder with our
-     * identifier is found and needs a value
-     * We specify the value identifier in this method
-     */
-    public String onRequest(Player p, String identifier) {
-
-        // %example_placeholder1%
-        if (identifier.equals("placeholder1")) {
-            return "placeholder1 works";
-        }
-        // %example_placeholder2%
-        if (identifier.equals("placeholder2")) {
-            return "placeholder2 works";
-        }
-
-        // If an invalid placeholder was called, we return null.
-        return null;
-    }
+    // If an invalid placeholder was called, we return null.
+    return null;
+  }
 }
 ```
 
@@ -115,10 +116,12 @@ This expansion will load, when the class is setup, to require a dependency and t
 
 Example of such an expansion-class (Note how similar it is to the previous one):
 ```java
-package at.helpchat.placeholderapi;
+package at.helpchat.placeholderapi.example;
 
 import me.clip.placeholderapi.PlaceholderAPI;
 import me.clip.placeholderapi.expansion.PlaceholderExpansion;
+
+import at.helpch.someplugin.SomePlugin;
 
 import org.bukkit.Bukkit;
 import org.bukkit.entity.Player;
@@ -126,120 +129,122 @@ import org.bukkit.entity.Player;
 /*
  * This class will automatically register as a placeholder expansion
  * when a jar including this class is added to the
- * /plugins/placeholderapi/expansions/ folder
+ * /plugins/PlaceholderAPI/expansions/ folder
  */
-public class ExampleExpansion extends PlaceholderExpansion {
+public class ExampleExpansion extends PlaceholderExpansion{
 
-    private SomePlugin plugin;
+  private SomePlugin plugin;
+  /*
+   * Since this expansion requires access to the API of "SomePlugin"
+   * we must check if "SomePlugin" is on server in this method
+   */
+  @Override
+  public boolean canRegister() {
+      return Bukkit.getPluginManager().getPlugin(getPlugin()) != null;
+  }
+  /*
+   * We can optionally override this method if we need to initialize
+   * variables within this class if we need to or even if we have to
+   * do other checks to ensure the hook is properly setup.
+   */
+  @Override
+  public boolean register() {
     /*
-     * Since this expansion requires access to the API of "SomePlugin"
-     * we must check if "SomePlugin" is on server in this method
+     * Make sure "SomePlugin" is on the server
      */
-    @Override
-    public boolean canRegister() {
-        return Bukkit.getPluginManager().getPlugin(getPlugin()) != null;
+    if (!canRegister()) {
+      return false;
     }
-
-    /*
-     * We can optionally override this method if we need to initialize
-     * variables within this class if we need to or even if we have to
-     * do other checks to ensure the hook is properly setup.
-     */
-    @Override
-    public boolean register() {
-        /*
-         * Make sure "SomePlugin" is on the server
-         */
-        if (!canRegister()) {
-            return false;
-        }
  
-        /*
-         * "SomePlugin" does not have static methods to access
-         * its api so we must create set a variable to obtain access to it
-         */
-        plugin = (SomePlugin) Bukkit.getPluginManager().getPlugin(getPlugin());
+    /*
+     * "SomePlugin" does not have static methods to access
+     * its api so we must create set a variable to obtain access to it
+     */
+    plugin = (SomePlugin) Bukkit.getPluginManager().getPlugin(getPlugin());
  
-        /*
-         * If for some reason the plugin isn't active (null), we return false
-         */
-        if (plugin == null) {
-            return false;
-        }
-        /*
-         * Since we override the register method, we need to manually
-         * register this hook
-         */
-        return PlaceholderAPI.registerPlaceholderHook(getIdentifier(), this);
-    }
-
     /*
-     * The name of the person who created this expansion should go here
+     * If for some reason the plugin isn't active (null), we return false
      */
-    @Override
-    public String getAuthor() {
-        return "HelpChat";
+    if (plugin == null) {
+      return false;
     }
-
     /*
-     * The placeholder identifier should go here
-     * This is what tells PlaceholderAPI to call our onPlaceholderRequest
-     * method to obtain a value if a placeholder starts with our identifier.
-     * This must be unique and can not contain % or _
+     * Since we override the register method, we need to manually
+     * register this hook
      */
-    @Override
-    public String getIdentifier() {
-        return "example";
+    return PlaceholderAPI.registerPlaceholderHook(getIdentifier(), this);
+  }
+
+  /*
+   * The name of the person who created this expansion should go here
+   */
+  @Override
+  public String getAuthor() {
+    return "HelpChat";
+  }
+
+  /*
+   * The placeholder identifier should go here
+   * This is what tells PlaceholderAPI to call our onRequest
+   * method to obtain a value if a placeholder starts with
+   * our identifier.
+   * This must be unique and can not contain % or _
+   */
+  @Override
+  public String getIdentifier() {
+    return "example";
+  }
+
+  /*
+   * If an expansion requires another plugin as a dependency, the proper
+   * name of the dependency should go here.
+   * Set this to null if your placeholders do not require another plugin
+   * to be installed on the server for them to work.
+   *
+   * This is extremely important to set if you do have a dependency because
+   * if your dependency is not loaded when this hook is registered, it will
+   * be added to a cache to be registered when plugin: "getPlugin()" is
+   * enabled on the server and that will cause issues.
+   */
+  @Override
+  public String getPlugin() {
+    return "SomePlugin";
+  }
+
+  /*
+   * This is the version of this expansion
+   * It doesn't need to be a number tho
+   */
+  @Override
+  public String getVersion() {
+    return "1.0.0";
+  }
+
+  /*
+   * This is the method called when a placeholder with our
+   * identifier is found and needs a value
+   * We specify the value identifier in this method
+   */
+  public String onRequest(Player p, String identifier) {
+
+    if(p == null) {
+      return "";
     }
 
-    /*
-     * if an expansion requires another plugin as a dependency, the proper
-     * name of the dependency should go here.
-     * Set this to null if your placeholders do not require another plugin
-     * to be installed on the server for them to work.
-     * This is extremely important to set if you do have a dependency because
-     * if your dependency is not loaded when this hook is registered, it will
-     * be added to a cache to be registered when plugin: "getPlugin()" is
-     * enabled on the server and that will cause issues.
-     */
-    @Override
-    public String getPlugin() {
-        return "SomePlugin";
+    // %example_placeholder1%
+    if(identifier.equals("placeholder1")) {
+      return plugin.getConfig().getString("placeholder1", "value doesnt exist");
+    }
+    // %example_placeholder2%
+    if(identifier.equals("placeholder2")) {
+      return plugin.getConfig().getString("placeholder2", "value doesnt exist");
     }
 
-    /*
-     * This is the version of this expansion
-     * It doesn't need to be a number tho
-     */
-    @Override
-    public String getVersion() {
-        return "1.0.0";
-    }
-
-    /*
-     * This is the method called when a placeholder with our
-     * identifier is found and needs a value
-     * We specify the value identifier in this method
-     */
-    public String onRequest(Player p, String identifier) {
-
-        if(p == null) {
-            return "";
-        }
-
-        // %example_placeholder1%
-        if (identifier.equals("placeholder1")) {
-            return plugin.getConfig().getString("placeholder1", "value doesnt exist");
-        }
-        // %example_placeholder2%
-        if (identifier.equals("placeholder2")) {
-            return plugin.getConfig().getString("placeholder2", "value doesnt exist");
-        }
-
-        // If an invalid placeholder was called, we return null.
-        return null;
-    }
+    // If an invalid placeholder was called, we return null.
+    return null;
+  }
 }
 ```
+
 Those are just the key things that you need.  
 You can do a lot more of stuff. Go to the [PlaceholderAPI-GitHub](https://github.com/PlaceholderAPI) to see some expansions, that are used.
