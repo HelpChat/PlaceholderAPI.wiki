@@ -140,7 +140,7 @@ If at the place of the download-command is `NO DOWNLOAD COMMAND`, then it does m
 - **[[PrisonMines|Placeholders#prisonmines]]**
 - **[[ProQuest|Placeholders#proquest]]**
 - **[[PVPLevels|Placeholders#pvplevels]]**
-- **[[PVP Stats|Placeholders#pvpstats]]**
+- **[[PVP Stats|Placeholders#pvp-stats]]**
 
 ## **Q**
 - **[[QuickSell|Placeholders#quicksell]]**
