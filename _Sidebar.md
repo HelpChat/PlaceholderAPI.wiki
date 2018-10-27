@@ -18,7 +18,7 @@
 ### Other
 **[[Expansion cloud]]**  
 **[[FAQ]]**  
-**[[Placeholders (WIP)|Placeholders]]**  
+**[[Placeholders|Placeholders]]**  
 (Click the arrows to expand)
 <details>
   <summary> [[PAPI-placeholders|Placeholders#papi-placeholders-1]] </summary>
@@ -64,4 +64,5 @@
   - [[T|Placeholders#t]]
   - [[U|Placeholders#u]]
   - [[V|Placeholders#v]]
+  - [[W|Placeholders#w]]
 </details>
