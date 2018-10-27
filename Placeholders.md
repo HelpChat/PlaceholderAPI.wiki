@@ -1,4 +1,3 @@
-# \### WORK IN PROGRESS \### #
 This is a list of all available placeholders.  
 A download-command for the extenion can be found at the area of the placeholder.  
 If at the place of the download-command is `NO DOWNLOAD COMMAND`, then it does mean, that the placeholders are hard-coded into the plugin.
@@ -34,6 +33,7 @@ If at the place of the download-command is `NO DOWNLOAD COMMAND`, then it does m
 - **[[AutoSell|Placeholders#autosell]]**
 
 ## **B**
+- **[[BedWars1058|Placeholders#bedwars1058]]**
 - **[[BattleLevels|Placeholders#battlelevels]]**
 - **[[BeautyQuests|Placeholders#beautyquests]]**
 - **[[BlockQuests|Placeholders#blockquests]]**
@@ -172,10 +172,15 @@ If at the place of the download-command is `NO DOWNLOAD COMMAND`, then it does m
 - **[[SuperVanish|Placeholders#superbvanish]]**
 
 ## **T**
+- **[[The Time|Placeholders#the-time]]**
+- **[[Thirst|Placeholders#thirst]]**
 - **[[Timed Rewards|Placeholders#timed-rewards]]**
+- **[[TNTRun_Reloaded|Placeholders#tntrun_reloaded]]**
 - **[[TokenEnchant|Placeholders#tokenenchant]]**
 - **[[TokenManager|Placeholders#tokenmanager]]**
 - **[[Towny|Placeholders#towny]]**
+- **[[Treasures|Placeholders#treasures]]**
+- **[[Trey's Double Jump|Placeholders#treys-double-jump]]**
 
 ## **U**
 - **[[USkyBlock|Placeholders#uskyblock]]**
@@ -189,6 +194,12 @@ If at the place of the download-command is `NO DOWNLOAD COMMAND`, then it does m
   - [[Permissions|Placeholders#permissions]]
 - **[[VoteParty|Placeholders#voteparty]]**
 - **[[VoteRoulette|Placeholders#voteroulette]]**
+- **[[VotingPlugin|Placeholders#votingplugin]]**
+
+## **W**
+- **[[WickedSkyWars|Placeholders#wickedskywars]]**
+- **[[WorldGuard|Placeholders#worldguard]]**
+
 
 ***
 ## PAPI-placeholders
@@ -662,6 +673,25 @@ This placeholders require the corresponding plugin to work.
 %battlelevels_globalbooster%
 %battlelevelseededfornext%
 %battlelevels_neededfornextremaining%
+```
+----
+
+- ### **[BedWars1058](https://www.spigotmc.org/resources/50942/)**
+> NO DOWNLOAD COMMAND
+
+```
+%bw1058_stats_firstplay%
+%bw1058_stats_lastplay%
+%bw1058_stats_kills%
+%bw1058_stats_wins%
+%bw1058_stats_finalkills%
+%bw1058_stats_deaths%
+%bw1058_stats_looses%
+%bw1058_stats_finaldeaths%
+%bw1058_stats_bedsdestroyed%
+%bw1058_stats_gamesplayed%
+%bw1058_current_playing%
+%bw1058_current_arenas%
 ```
 ----
 
@@ -1836,6 +1866,15 @@ Player-specific placeholder (Gets mine at the current location)
 ```
 ----
 
+- ### **[RecentFind (Treasures Add-on)](https://www.spigotmc.org/resources/33366/)**
+> NO DOWNLOAD COMMAND
+
+```
+%treasuresrecentfind_find_number_<number>%
+%treasuresrecentfind_from_first_<number>%
+```
+1 is most recent, 2 is second most, 3 third most, etc.
+
 - ### **[RedProtect](http://otmc.org/resources/15841/)**
 > NO DOWNLOAD COMMAND
 
@@ -2173,6 +2212,34 @@ The following placeholders are the same as above but instead of specifying the s
 ```
 ----
 
+- ### **[The Time](https://www.spigotmc.org/resources/25146/)**
+> NO DOWNLOAD COMMANDS
+
+```
+%TheTime_date_tick%
+%TheTime_date_second%
+%TheTime_date_minute%
+%TheTime_date_hour%
+%TheTime_date_day%
+%TheTime_date_day_name%
+%TheTime_date_dayOfWeek%
+%TheTime_date_week%
+%TheTime_date_month%
+%TheTime_date_month_name%
+%TheTime_date_year%
+%TheTime_date_era%
+%TheTime_date_era_name%
+```
+----
+
+- ### **[Thirst](https://www.spigotmc.org/resources/3316/)**
+> /papi ecloud download Thirst
+
+```
+%thirst_level%
+```
+----
+
 - ### **[Timed Rewards](https://www.spigotmc.org/resources/34008/)**
 > NO DOWNLOAD COMMANDS
 
@@ -2180,6 +2247,21 @@ The following placeholders are the same as above but instead of specifying the s
 %trs_claimed_<reward>%
 %trs_time_remaining_<reward>%
 %trs_name_<reward>%
+```
+----
+
+- ### **[TNTRun_Reloaded](https://www.spigotmc.org/resources/53359/)**
+> /papi ecloud download TNTRun
+
+Separate download link: https://www.spigotmc.org/resources/53945/
+
+```
+%tntrun_played%
+%tntrun_wins%
+%tntrun_losses%
+%tntrun_version%
+%tntrun_arena_count%
+%tntrun_player_count%
 ```
 ----
 
@@ -2216,6 +2298,28 @@ The following placeholders are the same as above but instead of specifying the s
 %towny_surname%
 %towny_town_rank%
 %towny_nation_rank%
+```
+----
+
+- ### **[Treasures](https://www.spigotmc.org/resources/14178/)**
+> NO DOWNLOAD COMMAND
+
+```
+%treasures_keys_<treasure name>%
+%treasures_canbuy_treasure_<treasure name>-<config file>%
+%treasures_treasure_price_<treasure name>-<config file>%
+```
+----
+
+- ### **[Trey's Double Jump](https://www.spigotmc.org/resources/19630/)**
+> NO DOWNLOAD COMMAND
+
+```
+%tdj_cooldown%
+%tdj_flightenabled%
+%tdj_doublejumpenabled%
+%tdj_groundpoundenabled%
+%tdj_canusegroundpound%
 ```
 ----
 
@@ -2313,10 +2417,72 @@ The following placeholders are the same as above but instead of specifying the s
 ```
 ----
 
-- ### **[]()**
-> 
+- ### **[VotingPlugin](https://www.spigotmc.org/resources/15358/)**
+> NO DOWNLOAD COMMAND
 
 ```
+%VotingPlugin_CanVote%
+%VotingPlugin_Next_SITENAME%
+%VotingPlugin_Last_SITENAME%
+%VotingPlugin_Points%
+%VotingPlugin_VotePartyVotesNeeded%
+%VotingPlugin_LastMonthTotal%
+%VotingPlugin_Total_All%
+%VotingPlugin_Total_Month%
+%VotingPlugin_Total_Week%
+%VotingPlugin_Total_Daily%
+%VotingPlugin_top_all_#%
+%VotingPlugin_top_month_#%
+%VotingPlugin_top_week_#%
+%VotingPlugin_top_daily_#%
+%VotingPlugin_top_all_position%
+%VotingPlugin_top_month_position%
+%VotingPlugin_top_week_position%
+%VotingPlugin_top_daily_position%
+%VotingPlugin_BestDailyTotal%
+%VotingPlugin_BestWeeklyTotal%
+%VotingPlugin_BestMonthlyTotal%
+%VotingPlugin_DailyVoteStreak%
+%VotingPlugin_WeeklyVoteStreak%
+%VotingPlugin_MonthlyVoteStreak%
+%VotingPlugin_BestDailyVoteStreak%
+%VotingPlugin_BestWeeklyVoteStreak%
+%VotingPlugin_BestMonthlyVoteStreak%
+%VotingPlugin_top_all_#_votes%
+%VotingPlugin_top_month_#_votes%
+%VotingPlugin_top_week_#_votes%
+%VotingPlugin_top_daily_#_votes%
+%VotingPlugin_VotePartyVotesCurrent%
+%VotingPlugin_VotePartyVotesRequired%
+```
+----
+
+- ### **[WickedSkyWars](https://www.spigotmc.org/resources/556/)**
+> NO DOWNLOAD COMMAND
+
+```
+%wickedskywars_score%
+%wickedskywars_kills%
+%wickedskywars_deaths%
+%wickedskywars_played%
+%wickedskywars_won%
+```
+----
+
+- ### **[WorldGuard](https://dev.bukkit.org/bukkit-plugins/worldguard/)**
+> /papi ecloud download WorldGuard
+
+```
+%worldguard_region_name%
+%worldguard_region_owner%
+%worldguard_region_members%
+%worldguard_region_flags%
+%worldguard_region_min_point_x%
+%worldguard_region_min_point_y%
+%worldguard_region_min_point_z%
+%worldguard_region_max_point_x%
+%worldguard_region_max_point_y%
+%worldguard_region_max_point_z%
 ```
 
 
