@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://www.spigotmc.org/attachments/icon2-png.323866/" alt="PlaceholderAPI">
+  <img src="https://i.imgur.com/8z0Cw70.png" alt="PlaceholderAPI">
 </p>
 
 **[[Main page|Home]]**
