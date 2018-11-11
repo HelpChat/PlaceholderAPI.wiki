@@ -1,4 +1,4 @@
-![](https://user-images.githubusercontent.com/11576465/46262161-a3e0f880-c4fd-11e8-97e2-12b7ac40f7db.png)
+![](https://i.imgur.com/Elxkfb8.png)
 
 ## About
 PlaceholderAPI utilizes a .jar based module system which allows placeholders to be packaged in a .jar file and loaded/enabled dynamicly when the .jar for a specific set of placeholders is located within the `/PlaceholderAPI/expansions/` folder.  
