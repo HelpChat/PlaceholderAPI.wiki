@@ -919,10 +919,11 @@ This can be used in plugins, that require a integer. (e.g. DeluxeMenus)
 %discordsrv_guild_bot_nickname%
 %discordsrv_guild_bot_game_name%
 %discordsrv_guild_bot_game_url%
-%discordsrv_user_id% %discordsrv_user_name%
+%discordsrv_user_id%
+%discordsrv_user_name%
 %discordsrv_user_effective_name%
 %discordsrv_user_nickname% 
-discordsrv_user_online_status%
+%discordsrv_user_online_status%
 %discordsrv_user_game_name%
 %discordsrv_user_game_url%
 %discordsrv_user_top_role_id%
