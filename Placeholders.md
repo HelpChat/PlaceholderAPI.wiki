@@ -153,6 +153,7 @@ If at the place of the download-command is `NO DOWNLOAD COMMAND`, then it does m
 
 ## **S**
 - **[[SellAll|Placeholders#sellall]]**
+- **[[SignLink|Placeholders#signlink]]**
 - **[[SimpleClans|Placeholders#simpleclans]]**
 - **[[SimpleCoinsAPI|Placeholders#simplecoinsapi]]**
 - **[[SimpleKillTracker|Placeholders#simplekilltracker]]**
@@ -1936,6 +1937,16 @@ Player-specific placeholder (Gets mine at the current location)
 %sellall_multiplier%
 %sellall_multitime%
 ```
+----
+
+- ### **[SignLink](https://www.spigotmc.org/resources/39593/)**
+> NO DOWNLOAD COMMAND
+
+```
+%sl_[variable name]%
+```
+Replace `[variable name]` with the name of the signlink variable
+
 ----
 
 - ### **[SimpleClans](https://www.spigotmc.org/resources/5269/)**
