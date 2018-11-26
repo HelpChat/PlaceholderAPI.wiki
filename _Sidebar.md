@@ -18,7 +18,8 @@
 ### Other
 **[[Expansion cloud]]**  
 **[[FAQ]]**  
-**[[Placeholders|Placeholders]]**  
+**[[Plugins using PlaceholderAPI]]**  
+**[[Placeholders]]**  
 (Click the arrows to expand)
 <details>
   <summary> [[PAPI-placeholders|Placeholders#papi-placeholders-1]] </summary>
