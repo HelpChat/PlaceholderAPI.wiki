@@ -591,7 +591,7 @@ This placeholders require the corresponding plugin to work.
 ```
 ----
 
-- ### **[AdvancedModReq](https://www.spigotmc.org/resources/40528/)
+- ### **[AdvancedModReq](https://www.spigotmc.org/resources/40528/)**
 > NO DOWNLOAD COMMAND
 
 ```
