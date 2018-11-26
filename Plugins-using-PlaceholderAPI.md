@@ -18,7 +18,7 @@ If your plugin isn't shown here and you want it to be added, [open an issue](/he
   - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#advancedcustommenu)]
 - **[AdvancedModReq](https://www.spigotmc.org/resources/40528/)**
   - [x] Supports placeholders.
-  - [ ] Provides own placeholders. [Link]
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#advancedmodreq)]
 - **[Advance Tab](https://www.spigotmc.org/resources/21958/)**
   - [x] Supports placeholders.
   - [ ] Provides own placeholders. [Link]
