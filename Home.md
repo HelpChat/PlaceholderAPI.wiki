@@ -18,6 +18,7 @@ It also has a list with all available placeholders (Work in progress).
 ### Other
 **[[Expansion cloud]]**  
 **[[FAQ]]**  
+**[[Plugins using PlaceholderAPI]]**  
 **[[Placeholders|Placeholders]]**  
 (Click the arrows to expand)
 <details>
