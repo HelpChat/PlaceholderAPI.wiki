@@ -33,8 +33,8 @@ If at the place of the download-command is `NO DOWNLOAD COMMAND`, then it does m
 - **[[AutoSell|Placeholders#autosell]]**
 
 ## **B**
-- **[[BedWars1058|Placeholders#bedwars1058]]**
 - **[[BattleLevels|Placeholders#battlelevels]]**
+- **[[BedWars1058|Placeholders#bedwars1058]]**
 - **[[BeautyQuests|Placeholders#beautyquests]]**
 - **[[BlockQuests|Placeholders#blockquests]]**
 
