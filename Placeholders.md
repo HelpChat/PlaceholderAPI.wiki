@@ -64,6 +64,7 @@ If at the place of the download-command is `NO DOWNLOAD COMMAND`, then it does m
 - **[[Enjin & DonationCraft 2.x|Placeholders#enjin--donationcraft-2x]]**
 - **[[Envoys|Placeholders#envoys]]**
 - **[[EpicFriends|Placeholders#epicfriends]]**
+- **[[essCore|Placeholders#esscore]]**
 - **[[Essentials|Placeholders#essentials]]**
 - **[[EZBlocks|Placeholders#ezblocks]]**
 - **[[EZPrestige|Placeholders#ezprestige]]**
