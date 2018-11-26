@@ -903,7 +903,7 @@ This can be used in plugins, that require a integer. (e.g. DeluxeMenus)
 ----
 
 - ### **[DiscordSRV](https://www.spigotmc.org/resources/18494/)**
-> NO DOWNLOAD COMMAND 
+> /papi ecloud download DiscordSRV 
 
 ```
 %discordsrv_guild_id%
