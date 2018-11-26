@@ -26,6 +26,7 @@ If at the place of the download-command is `NO DOWNLOAD COMMAND`, then it does m
 - **[[AcidIsland|Placeholders#acidisland]]**
 - **[[Advanced Abilities|Placeholders#advanced-abilities]]**
 - **[[AdvancedCustomMenu+|Placeholders#advancedcustommenu]]**
+- **[[AdvancedModReq|Placeholders#advancedmodreq]]**
 - **[[Animated Menu|Placeholders#animated-menu]]**
 - **[[ASkyBlock|Placeholders#askyblock]]**
 - **[[ASkyBlock/AcidIsland Island Border|Placeholders#askyblockacidisland-island-border]]**
@@ -587,6 +588,26 @@ This placeholders require the corresponding plugin to work.
 %advancedcustommenu_total%  
 %advancedcustommenu_name%  
 %advancedcustommenu_items%
+```
+----
+
+- ### **[AdvancedModReq](https://www.spigotmc.org/resources/40528/)
+> NO DOWNLOAD COMMAND
+
+```
+%advancedmodreq_flagged%
+%advancedmodreq_flagged_closed%
+%advancedmodreq_flagged_open%
+%advancedmodreq_total%
+%advancedmodreq_total_claimed%
+%advancedmodreq_total_closed%
+%advancedmodreq_total_open%
+%advancedmodreq_total_player%
+%advancedmodreq_total_player_closed%
+%advancedmodreq_total_player_open%
+%advancedmodreq_unflagged%
+%advancedmodreq_unflagged_closed%
+%advancedmodreq_unflagged_open%
 ```
 ----
 
