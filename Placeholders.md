@@ -246,7 +246,8 @@ Lists players with a certain permission or in a certain world... 'nuf said.
 Lets you make simple or advanced calculations.  
 Placeholders are supported (You have to use `{}` instead of `%`).  
 Supports all calculations you can do with [EvalEx](https://github.com/uklimaschewski/EvalEx) with the exception of `%`.  
-You have to use `[prc]` for using the `%` symbol.
+You have to use `[prc]` for using the `%` symbol.  
+You can use `[precision:<number>]` in the placeholder, to set, how many digits after the `.` are shown.
 
 ```
 %math_<math expression>%
@@ -1026,7 +1027,7 @@ This expansion works with both Essentials and EssentialsX (Second one is recomme
 %essentials_afk%
 %essentials_vanished%
 %essentials_fly%
-%essentials_safe_online%.
+%essentials_safe_online%
 ```
 ----
 
@@ -1270,7 +1271,7 @@ This expansion works with both Essentials and EssentialsX (Second one is recomme
 ```
 ----
 
-- ### **[Hugs](https://www.spigotmc.org/resources/hugs.39722/)**
+- ### **[Hugs](https://www.spigotmc.org/resources/39722/)**
 > NO DOWNLOAD COMMAND
 
 ```
@@ -2008,7 +2009,7 @@ Replace `[variable name]` with the name of the signlink variable
 ```
 ----
 
-- ### **[SimpleCoinsAPI](https://www.spigotmc.org/resources/simplecoins-api.1432/)**
+- ### **[SimpleCoinsAPI](https://www.spigotmc.org/resources/1432/)**
 > NO DOWNLOAD COMMAND
 
 ```
@@ -2061,7 +2062,7 @@ Replace `[variable name]` with the name of the signlink variable
 %skillapi_skill_req_<skillName>%
 ```
 
-The following placeholders are the same as above but instead of specifying the skillName, you can specify a number from 1- <amount of skills a player has> which will show the information related to the players 1st, 2nd, 3rd skill and so on...
+The following placeholders are the same as above but instead of specifying the skillName, you can specify a number from 1 to pretty much infinity <amount of skills a player has> which will show the information related to the players 1st, 2nd, 3rd skill and so on...
 ```
 %skillapi_player_skill_points_<#>%
 %skillapi_player_skill_level_<#>%
@@ -2369,7 +2370,7 @@ Separate download link: https://www.spigotmc.org/resources/53945/
 ```
 ----
 
-- ### **[UltimateChat](https://www.spigotmc.org/resources/uchat.23767/)**
+- ### **[UltimateChat](https://www.spigotmc.org/resources/23767/)**
 > NO DOWNLOAD COMMAND
 
 ```
