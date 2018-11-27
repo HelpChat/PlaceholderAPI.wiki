@@ -1,8 +1,32 @@
 This here is a list of all plugins supporting PlaceholderAPI by either having their own placeholders added, or just allowing other placeholders to be used.  
 If your plugin isn't shown here and you want it to be added, [open an issue](/help-chat/PlaceholderAPI/issues/new?template=feature_request.md) and we will add it!
 
-**This site is work in progress! Report any wrong information through an issue!**
+## Plugins
+* **[[A|Plugins using PlaceholderAPI#A]]**
+* **[[B|Plugins using PlaceholderAPI#B]]**
+* **[[C|Plugins using PlaceholderAPI#C]]**
+* **[[D|Plugins using PlaceholderAPI#D]]**
+* **[[E|Plugins using PlaceholderAPI#E]]**
+* **[[F|Plugins using PlaceholderAPI#F]]**
+* **[[G|Plugins using PlaceholderAPI#G]]**
+* **[[H|Plugins using PlaceholderAPI#H]]**
+* **[[I|Plugins using PlaceholderAPI#I]]**
+* **[[J|Plugins using PlaceholderAPI#J]]**
+* **[[K|Plugins using PlaceholderAPI#K]]**
+* **[[L|Plugins using PlaceholderAPI#L]]**
+* **[[M|Plugins using PlaceholderAPI#M]]**
+* **[[N|Plugins using PlaceholderAPI#N]]**
+* **[[O|Plugins using PlaceholderAPI#O]]**
+* **[[P|Plugins using PlaceholderAPI#P]]**
+* **[[Q|Plugins using PlaceholderAPI#Q]]**
+* **[[R|Plugins using PlaceholderAPI#R]]**
+* **[[S|Plugins using PlaceholderAPI#S]]**
+* **[[T|Plugins using PlaceholderAPI#T]]**
+* **[[U|Plugins using PlaceholderAPI#U]]**
+* **[[V|Plugins using PlaceholderAPI#V]]**
+* **[[W|Plugins using PlaceholderAPI#W]]**
 
+----
 ## A
 - **[AcidIsland](https://www.spigotmc.org/resources/581/)**
   - [ ] Supports placeholders.
@@ -169,7 +193,7 @@ If your plugin isn't shown here and you want it to be added, [open an issue](/he
 - **[DeluxeTags](https://www.spigotmc.org/resources/4390/)**
   - [x] Supports placeholders.
   - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#deluxetags)]
-- **[Depinezen]() (For [Denizen](https://www.spigotmc.org/resources/21039/))**
+- **[Depinezen](https://github.com/DenizenScript/Depenizen-For-Bukkit/blob/master/README.md) (For [Denizen](https://www.spigotmc.org/resources/21039/))**
   - [x] Supports placeholders.
   - [x] Provides own placeholders (Denizen). [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#denizen)]
 - **[DiscordSRV](https://www.spigotmc.org/resources/18494/)**
@@ -262,6 +286,408 @@ If your plugin isn't shown here and you want it to be added, [open an issue](/he
 
 ----
 ## I
-- **[]()**
+- **[IslandRate (ASkyBlock Addon)](https://www.spigotmc.org/resources/53519/)**
   - [ ] Supports placeholders.
-  - [ ] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#)]
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#islandrate-askyblock-addon)]
+- **[IslandRate (AcidIsland Addon)](https://www.spigotmc.org/resources/54913/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#islandrate-acidisland-addon)]
+- **[ItemJoin](https://www.spigotmc.org/resources/12661/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+
+----
+## J
+- **[Jobs Reborn](https://www.spigotmc.org/resources/4216/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#jobs-reborn)]
+- **[JSONChat](https://www.spigotmc.org/resources/17744/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+
+----
+## K
+- **[KillStats](http://dev.bukkit.org/bukkit-plugins/killstats-v1-0/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#killstats)]
+- **[Kingdoms+](https://www.spigotmc.org/resources/11833/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#kingdoms)]
+
+----
+## L
+- **[LeaderHeads](https://www.spigotmc.org/resources/2079/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#leaderheads)]
+- **[LegendQuest](https://www.spigotmc.org/resources/2120/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#legendquest)]
+- **[LuckPerms](https://www.spigotmc.org/resources/28140/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#luckperms)]
+- **[LWC (Modern LWC)](https://www.spigotmc.org/resources/2162/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#lwc)]
+
+----
+## M
+- **[Marcely's Bedwars](https://www.spigotmc.org/resources/13622/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+- **[Marriage (reloaded)](https://www.spigotmc.org/resources/18998/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#marriage-reloaded)]
+- **[MarriageMaster](http://dev.bukkit.org/bukkit-plugins/marriage-master/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#marriagemaster)]
+- **[MCInfected](https://www.spigotmc.org/resources/2133/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#mcinfected)]
+- **[MCInfected-Ranks](https://www.spigotmc.org/resources/2826/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#mcinfected-ranks)]
+- **[McMMO](https://www.spigotmc.org/resources/2445/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#mcmmo)]
+- **[Menu](https://www.spigotmc.org/resources/50658/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+- **[Minecord](https://www.spigotmc.org/resources/44055/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#minecord)]
+- **[MineCrates](https://www.spigotmc.org/resources/4685/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#minecrates)]
+- **[MinetopiaSDB](https://www.spigotmc.org/resources/28830/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+- **[MixStepManager](https://www.spigotmc.org/resources/23531/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+- **[MobHunting](https://www.spigotmc.org/resources/3582/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#mobhunting)]
+- **[MultiClan 2.0](https://www.spigotmc.org/resources/23927/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+- **[Multiverse-Core](https://www.spigotmc.org/resources/390/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#multiverse-core)]
+- **[MurderMystery 2](https://www.spigotmc.org/resources/36894/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+- **[MyCommand](http://dev.bukkit.org/bukkit-plugins/mycommand/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#mycommand)]
+- **[MyPet](https://www.spigotmc.org/resources/12725/) [[Premium](https://www.spigotmc.org/resources/17566/)]**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#mypet-premium)]
+- **[MyPrefixSystem](https://www.spigotmc.org/resources/46244/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#myprefixsystem)]
+
+----
+## N
+- **[Nicknamer](https://www.spigotmc.org/resources/5341/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#nicknamer)]
+- **[NickReloaded](https://www.spigotmc.org/resources/46335/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#nickreloaded)]
+- **[Nicky](https://www.spigotmc.org/resources/590/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#nicky)]
+
+----
+## O
+- **[OneTimeUse](https://www.spigotmc.org/resources/13907/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+- **[OnTime](http://dev.bukkit.org/bukkit-plugins/ontime/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#ontime)]
+- **[Outpost](https://www.spigotmc.org/resources/38657/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholdersoutpost)]
+
+----
+## P
+- **[Parkour](https://www.spigotmc.org/resources/23685/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#parkour)]
+- **[Parties](https://www.spigotmc.org/resources/3709/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#parties)]
+- **[PixelVip](https://www.spigotmc.org/resources/30438/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#pixelvip)]
+- **[PlayerBalancerAddon](https://www.spigotmc.org/resources/51220/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+- **[PlayTime](https://www.spigotmc.org/resources/26016/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#playtime)]
+- **[PlayerPoints](http://dev.bukkit.org/bukkit-plugins/playerpoints/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#playerpoints)]
+- **[PlotSquared](https://www.spigotmc.org/resources/1177/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#plotsquared)]
+- **[PointsAPI](https://www.spigotmc.org/resources/13957/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#pointsapi)]
+- **[Potatoes](https://www.spigotmc.org/resources/12353/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+- **[PremiumVanish](https://www.spigotmc.org/resources/14404/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#premiumvanish)]
+- **[PrisonMines](https://www.spigotmc.org/resources/4046/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#prisonmines)]
+- **[PrisonRanksX](https://www.spigotmc.org/resources/55899/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+- **[ProdigyGadget](https://www.spigotmc.org/resources/1335/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+- **[ProQuest](https://www.spigotmc.org/resources/18249/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#proquest)]
+- **[PurpleIRC](https://www.spigotmc.org/resources/2836/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+- **[PvPLevels](https://www.spigotmc.org/resources/20807/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#pvplevels)]
+- **[PvP Stats](http://dev.bukkit.org/bukkit-plugins/pvp-stats/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#pvp-stats)]
+- **[PyrCore](https://www.spigotmc.org/resources/24180/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+
+----
+## Q
+- **[QuestCreator](https://www.spigotmc.org/resources/38734/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+- **[QuickBoard](https://www.spigotmc.org/resources/15057/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+- **[QuickSell](https://www.spigotmc.org/resources/6107/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#quicksell)]
+
+----
+## R
+- **[RecentFind (Treasures Add-on)](https://www.spigotmc.org/resources/33366/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#recentfind-treasures-add-on)]
+- **[RedProtect](http://otmc.org/resources/15841/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#redprotect)]
+- **[ReporterGUI](https://www.spigotmc.org/resources/8596/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+- **[RoyalCommands](https://www.spigotmc.org/resources/4113/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#royalcommands)]
+- **[ReferralSystem](https://www.spigotmc.org/resources/29709/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#referralsystem)]
+- **[Rankup](https://www.spigotmc.org/resources/17933/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#rankup)]
+- **[Residence](https://www.spigotmc.org/resources/11480/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+
+----
+## S
+- **[Scoreboard Sidebar API](https://www.spigotmc.org/resources/21042/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+- **[ScrollBoard](https://www.spigotmc.org/resources/24697/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+- **[Skellett (Skript Add-on)](https://forums.skunity.com/resources/24/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+- **[SellAll](https://www.spigotmc.org/resources/1221/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#sellall)]
+- **[Server List/Staff List](https://www.spigotmc.org/resources/15119/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+- **[ServerSelectorX](https://www.spigotmc.org/resources/32853/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+- **[SignLink](https://www.spigotmc.org/resources/39593/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#signlink)]
+- **[SimpleBoard](https://www.spigotmc.org/resources/39597/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+- **[SimpleClans](https://www.spigotmc.org/resources/5269/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#simpleclans)]
+- **[SimpleCoinsAPI](https://www.spigotmc.org/resources/1432/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#simplecoinsapi)]
+- **[SimpleKillTracker](https://www.spigotmc.org/resources/17651/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#simplekilltracker)]
+- **[SimplePrefix](http://dev.bukkit.org/bukkit-plugins/simple-prefix/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#simpleprefix)]
+- **[Simple Suffix](http://dev.bukkit.org/bukkit-plugins/simple-suffix/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#simple-suffix)]
+- **[SkillAPI](https://www.spigotmc.org/resources/4824/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#skillapi)]
+- **[Skript](https://github.com/bensku/Skript)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#skript)]
+- **[SkyWars](https://www.spigotmc.org/resources/6525/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+- **[SkyWarsReloaded](https://www.spigotmc.org/resources/3796/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#skywarsreloaded)]
+- **[SpigotBoard](https://www.spigotmc.org/resources/47497/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+- **[SpigotLib](https://www.spigotmc.org/resources/5925/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+- **[SpigotLobby](https://www.spigotmc.org/resources/58797/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+- **[SQLPerms](https://www.spigotmc.org/resources/1462/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#sqlperms)]
+- **[SQLTokens](https://www.spigotmc.org/resources/3482/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#sqltokens)]
+- **[sTablist](https://www.spigotmc.org/resources/12234/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+- **[Staff Facilities](https://www.spigotmc.org/resources/13097/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+- **[Statz](https://www.spigotmc.org/resources/25969/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#statz)]
+- **[stTitles](https://www.spigotmc.org/resources/8310/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#sttitles)]
+- **[SuperbVote](https://www.spigotmc.org/resources/11626/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#superbvote)]
+- **[SuperCredits](https://www.spigotmc.org/resources/31074/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#supercredits)]
+- **[SuperScratch](https://www.spigotmc.org/resources/12250/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+- **[SuperVanish](https://www.spigotmc.org/resources/1331/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#supervanish)]
+
+----
+## T
+- **[The Time](https://www.spigotmc.org/resources/25146/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#the-time)]
+- **[Thirst](https://www.spigotmc.org/resources/3316/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#thirst)]
+- **[Timed Rewards](https://www.spigotmc.org/resources/34008/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#timed-rewards)]
+- **[TNTRun_Reloaded](https://www.spigotmc.org/resources/53359/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#tntrun_reloaded)]
+- **[TokenEnchant](https://www.spigotmc.org/resources/2287/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#tokenenchant)]
+- **[TokenManager](https://www.spigotmc.org/resources/8610/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#tokenmanager)]
+- **[Towny](http://palmergames.com/towny/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#towny)]
+- **[Treasures](https://www.spigotmc.org/resources/14178/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#treasures)]
+- **[Trey's Double Jump](https://www.spigotmc.org/resources/19630/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#treys-double-jump)]
+
+----
+## U
+- **[UChat](https://www.spigotmc.org/resources/23767/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+- **[UltimateAnnounce+](https://www.spigotmc.org/resources/7459/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+- **[UltimateBossBar](https://www.spigotmc.org/19303/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+- **[UltraMenu](https://www.spigotmc.org/resources/27856/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+- **[Ultra Permissions](https://www.spigotmc.org/resources/42678/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+- **[Ultra Simple Staff Chat](https://www.spigotmc.org/resources/22064/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+- **[USkyBlock](https://www.spigotmc.org/resources/2280/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#uskyblock)]
+- **[UltimateChat](https://www.spigotmc.org/resources/uchat.23767/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#ultimatechat)]
+- **[UltimateVotes](https://www.spigotmc.org/resources/516)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#ultimatevotes)]
+- **[UnityGen](https://www.spigotmc.org/resources/26218/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#unitygen)]
+
+----
+## V
+- **[VariableTriggers](https://dev.bukkit.org/projects/variabletriggers)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+- **[Vault](http://dev.bukkit.org/bukkit-plugins/vault/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#vault)]
+- **[VentureChat](https://www.spigotmc.org/resources/771/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+- **[VoteParty](https://www.spigotmc.org/resources/987/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#voteparty)]
+- **[VoteRoulette](http://dev.bukkit.org/bukkit-plugins/voteroulette/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#voteroulette)]
+- **[VotingPlugin](https://www.spigotmc.org/resources/15358/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#votingplugin)]
+
+----
+## W
+- **[WickedSkyWars](https://www.spigotmc.org/resources/556/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#wickedskywars)]
+- **[WonderHUD](https://www.spigotmc.org/resources/12220/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
+- **[WorldGuard](https://dev.bukkit.org/bukkit-plugins/worldguard/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#worldguard)]
