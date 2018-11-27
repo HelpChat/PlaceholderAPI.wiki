@@ -117,7 +117,7 @@ If at the place of the download-command is `NO DOWNLOAD COMMAND`, then it does m
 - **[[MobHunting|Placeholders#mobhunting]]**
 - **[[Multiverse-Core|Placeholders#multiverse-core]]**
 - **[[MyCommand|Placeholders#mycommand]]**
-- **[[MyPet|Placeholders#mypet]]**
+- **[[MyPet|Placeholders#mypet-premium]] [[Premium](https://www.spigotmc.org/resources/17566/)]**
 - **[[MyPrefixSystem|Placeholders#myprefixsystem]]**
 - **[[MySQLTokens|Placeholders#mysqltokens]]**
 
