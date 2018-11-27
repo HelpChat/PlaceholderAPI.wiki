@@ -1607,7 +1607,7 @@ This expansion works with both Essentials and EssentialsX (Second one is recomme
 ```
 ----
 
-- ### **[MyPet](https://www.spigotmc.org/resources/12725/)**
+- ### **[MyPet](https://www.spigotmc.org/resources/12725/) [[Premium](https://www.spigotmc.org/resources/17566/)]**
 > NO DOWNLOAD COMMAND
 
 ```
