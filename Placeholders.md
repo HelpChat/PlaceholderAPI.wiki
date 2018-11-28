@@ -29,7 +29,6 @@ If at the place of the download-command is `NO DOWNLOAD COMMAND`, then it does m
 - **[[AdvancedModReq|Placeholders#advancedmodreq]]**
 - **[[Animated Menu|Placeholders#animated-menu]]**
 - **[[ASkyBlock|Placeholders#askyblock]]**
-- **[[ASkyBlock/AcidIsland Island Border|Placeholders#askyblockacidisland-island-border]]**
 - **[[AutoRank|Placeholders#autorank]]**
 - **[[AutoSell|Placeholders#autosell]]**
 
@@ -89,6 +88,7 @@ If at the place of the download-command is `NO DOWNLOAD COMMAND`, then it does m
 - **[[Hugs|Placeholders#hugs]]**
 
 ## **I**
+- **[[Island Border (ASkyblock / BentoBox / uSkyBlock / AcidIsland)|Placeholders#island-border-askyblock--bentobox--uskyblock--acidisland]]**
 - **[[IslandRate (ASkyBlock Addon)|Placeholders#islandrate-askyblock-addon]]**
 - **[[IslandRate (AcidIsland Addon)|Placeholders#islandrate-acidisland-addon]]**
 - **[[IslandWorld|Placeholders#islandworld]]**
@@ -640,14 +640,6 @@ This placeholders require the corresponding plugin to work.
 %askyblock_coop_islands%
 %askyblock_has_island%
 %askyblock_owner%
-```
-----
-
-- ### **[ASkyBlock/AcidIsland Island Border](https://www.spigotmc.org/resources/56320)**
-> NO DOWNLOAD COMAND 
-
-```
-%isborder_status%
 ```
 ----
 
@@ -1278,6 +1270,16 @@ This expansion works with both Essentials and EssentialsX (Second one is recomme
 %hugs_total%
 %hugs_player_total_given%
 %hugs_player_total_received%
+```
+----
+
+- ### **[Island Border (ASkyblock / BentoBox / uSkyBlock / AcidIsland)](https://www.spigotmc.org/resources/56320/)**
+> NO DOWNLOAD COMMAND
+
+```
+%isborder_status%
+%isborder_size%
+%isborder_color%
 ```
 ----
 
