@@ -154,6 +154,9 @@ If your plugin isn't shown here and you want it to be added, [open an issue](/he
 - **[Compassance](https://www.spigotmc.org/resources/18327/)**
   - [ ] Supports placeholders.
   - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#compassance)]
+- **[Country on Join](https://www.spigotmc.org/resources/34275/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#country-on-join)]
 - **[CraftConomy](https://www.spigotmc.org/resources/2395/)**
   - [ ] Supports placeholders.
   - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#craftconomy)]
