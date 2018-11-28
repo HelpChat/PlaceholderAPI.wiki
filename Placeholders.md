@@ -832,7 +832,7 @@ This placeholders require the corresponding plugin to work.
 ```
 ----
 
-- ### **[Country on Join](https://www.spigotmc.org/resources/34275/)
+- ### **[Country on Join](https://www.spigotmc.org/resources/34275/)**
 > NO DOWNLOAD COMMAND
 
 ```
