@@ -48,6 +48,7 @@ If at the place of the download-command is `NO DOWNLOAD COMMAND`, then it does m
 - **[[Clans|Placeholders#clans]]**
 - **[[CombatLogX|Placeholders#combatlogx]]**
 - **[[Compassance|Placeholders#compassance]]**
+- **[[Country on Join|Placeholders#country-on-join]]**
 - **[[CraftConomy|Placeholders#craftconomy]]**
 - **[[CraftingStore.net|Placeholders#craftingstorenet]]**
 
@@ -828,6 +829,15 @@ This placeholders require the corresponding plugin to work.
 %compassance_p_target_location%
 %compassance_p_target_distance%
 %compassance_p_string_theme_<theme-id>%
+```
+----
+
+- ### **[Country on Join](https://www.spigotmc.org/resources/34275/)
+> NO DOWNLOAD COMMAND
+
+```
+%countryonjoin_player_country_code%
+%countryonjoin_player_country_name%
 ```
 ----
 
