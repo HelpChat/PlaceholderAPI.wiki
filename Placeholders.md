@@ -104,6 +104,7 @@ If at the place of the download-command is `NO DOWNLOAD COMMAND`, then it does m
 ## **L**
 - **[[LeaderHeads|Placeholders#leaderheads]]**
 - **[[LegendQuest|Placeholders#legendquest]]**
+- **[[LemonMobCoins|Placeholders#lemonmobcoins]]**
 - **[[LuckPerms|Placeholders#luckperms]]**
 - **[[LWC|Placeholders#lwc]]**
 
@@ -1436,6 +1437,16 @@ This expansion works with both Essentials and EssentialsX (Second one is recomme
 %legendquest_intmod%
 %legendquest_wismod%
 %legendquest_chrmod%
+```
+----
+
+- ### **[LemonMobCoins](https://www.spigotmc.org/resources/59402/)**
+> /papi ecloud download lemonmobcoins
+
+```
+%lemonmobcoins_balance%
+%lemonmobcoins_balance_fixed%
+%lemonmobcoins_balance_formatted%
 ```
 ----
 
