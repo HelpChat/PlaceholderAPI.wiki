@@ -325,6 +325,9 @@ If your plugin isn't shown here and you want it to be added, [open an issue](/he
 - **[LegendQuest](https://www.spigotmc.org/resources/2120/)**
   - [ ] Supports placeholders.
   - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#legendquest)]
+- **[LemonMobCoins](https://www.spigotmc.org/resources/59402/)**
+  - [x] Supports placeholders.
+  - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#lemonmobcoins)]
 - **[LuckPerms](https://www.spigotmc.org/resources/28140/)**
   - [ ] Supports placeholders.
   - [x] Provides own placeholders. [[Link](/help-chat/PlaceholderAPI/wiki/Placeholders#luckperms)]
