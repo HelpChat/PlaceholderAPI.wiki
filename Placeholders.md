@@ -1909,7 +1909,7 @@ Player-specific placeholder (Gets mine at the current location)
 ```
 ----
 
-- ### **[QuestCreator](https://www.spigotmc.org/resources/38734/)
+- ### **[QuestCreator](https://www.spigotmc.org/resources/38734/)**
 > NO DOWNLOAD COMMAND
 
 ```
