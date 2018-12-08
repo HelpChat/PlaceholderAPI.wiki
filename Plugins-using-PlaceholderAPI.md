@@ -474,7 +474,7 @@ If your plugin isn't shown here and you want it to be added, [open an issue](/he
 ## Q
 - **[QuestCreator](https://www.spigotmc.org/resources/38734/)**
   - [x] Supports placeholders.
-  - [ ] Provides own placeholders. [Link]
+  - [x] Provides own placeholders. [**[[Link|Placeholders#questcreator]]**]
 - **[QuickBoard](https://www.spigotmc.org/resources/15057/)**
   - [x] Supports placeholders.
   - [ ] Provides own placeholders. [Link]
