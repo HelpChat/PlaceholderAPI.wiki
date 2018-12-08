@@ -147,6 +147,7 @@ If at the place of the download-command is `NO DOWNLOAD COMMAND`, then it does m
 - **[[PVP Stats|Placeholders#pvp-stats]]**
 
 ## **Q**
+- **[[QuestCreator|Placeholders#questcreator]]**
 - **[[QuickSell|Placeholders#quicksell]]**
 
 ## **R**
@@ -1905,6 +1906,21 @@ Player-specific placeholder (Gets mine at the current location)
 %pvpstats_elo%
 %pvpstats_killstreak%
 %pvpstats_maxstreak%
+```
+----
+
+- ### **[QuestCreator](https://www.spigotmc.org/resources/38734/)
+> NO DOWNLOAD COMMAND
+
+```
+%questcreator_status_[model id]%
+%questcreator_completion_[model id]%
+%questcreator_cooldownmillis_[model id]%
+%questcreator_cooldown_[model id]%
+%questcreator_lastcompletionmillis_[model id]%
+%questcreator_lastcompletion_[model id]%
+%questcreator_variable_[variable name]%
+%questcreator_hasjournaltoggle%
 ```
 ----
 
