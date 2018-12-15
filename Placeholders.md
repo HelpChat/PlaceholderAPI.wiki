@@ -171,9 +171,9 @@ If at the place of the download-command is `NO DOWNLOAD COMMAND`, then it does m
 - **[[SkywarsReloaded|Placeholders#skywarsreloaded]]**
 - **[[SQLPerms|Placeholders#sqlperms]]**
 - **[[SQLTokens|Placeholders#sqltokens]]**
-- **[[stTitles|Placeholders#sttitles]]**
 - **[[Statz|Placeholders#statz]]**
 - **[[StrikePractice 2|Placeholders#strikepractice-2]]**
+- **[[stTitles|Placeholders#sttitles]]**
 - **[[SuperbVote|Placeholders#superbvote]]**
 - **[[SuperCredits|Placeholders#supercredits]]**
 - **[[SuperVanish|Placeholders#superbvanish]]**
@@ -2252,17 +2252,6 @@ The following placeholders are the same as above but instead of specifying the s
 ```
 ----
 
-- ### **[stTitles](https://www.spigotmc.org/resources/8310/)**
-> NO DOWNLOAD COMMANDS
-
-```
-%sttitles_name%
-%sttitles_id%
-%sttitles_display%
-%sttitles_content%
-```
-----
-
 - ### **[StrikePractice 2](https://www.spigotmc.org/resources/46906/)**
 > NO DOWNLOAD COMMAND
 
@@ -2350,6 +2339,17 @@ Per Player/Event placeholders:
  
 %strikepractice_top_[stats][number]%
 %strikepractice_top_[stats][number]_value%
+```
+----
+
+- ### **[stTitles](https://www.spigotmc.org/resources/8310/)**
+> NO DOWNLOAD COMMANDS
+
+```
+%sttitles_name%
+%sttitles_id%
+%sttitles_display%
+%sttitles_content%
 ```
 ----
 
