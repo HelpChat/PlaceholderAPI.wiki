@@ -2263,7 +2263,7 @@ The following placeholders are the same as above but instead of specifying the s
 ```
 ----
 
-- ### **[StrikePractice 2](https://www.spigotmc.org/resources/46906/)
+- ### **[StrikePractice 2](https://www.spigotmc.org/resources/46906/)**
 > NO DOWNLOAD COMMAND
 
 ```
