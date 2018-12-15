@@ -173,6 +173,7 @@ If at the place of the download-command is `NO DOWNLOAD COMMAND`, then it does m
 - **[[SQLTokens|Placeholders#sqltokens]]**
 - **[[stTitles|Placeholders#sttitles]]**
 - **[[Statz|Placeholders#statz]]**
+- **[[StrikePractice 2|Placeholders#strikepractice-2]]**
 - **[[SuperbVote|Placeholders#superbvote]]**
 - **[[SuperCredits|Placeholders#supercredits]]**
 - **[[SuperVanish|Placeholders#superbvanish]]**
@@ -2259,6 +2260,96 @@ The following placeholders are the same as above but instead of specifying the s
 %sttitles_id%
 %sttitles_display%
 %sttitles_content%
+```
+----
+
+- ### **[StrikePractice 2](https://www.spigotmc.org/resources/46906/)
+> NO DOWNLOAD COMMAND
+
+```
+%strikepractice_players%
+%strikepractice_next_event_name%
+%strikepractice_next_event_time%
+%strikepractice_in_fight%
+%strikepractice_in_queue%
+%strikepractice_in_ranked_queue%
+%strikepractice_in_unranked_queue%
+%strikepractice_online_staff%
+%strikepractice_tps%
+%strikepractice_time%
+```
+
+Per Player/Event placeholders:  
+```
+%strikepractice_ping%
+%strikepractice_kills%
+%strikepractice_deaths%
+%strikepractice_premiummatches%
+%strikepractice_brackets_wins%
+%strikepractice_lms_wins%
+%strikepractice_party_vs_party_wins%
+%strikepractice_player%
+%strikepractice_custom_name%
+%strikepractice_display_name%
+%strikepractice_world%
+%strikepractice_global_elo%
+%strikepractice_elo_rank%
+%strikepractice_elo_<kit>%
+%strikepractice_party_members%
+%strikepractice_party_owner%
+%strikepractice_enderpearl_cooldown%
+%strikepractice_is_enderpearl_cooldown%
+%strikepractice_arena%
+%strikepractice_kit%
+%strikepractice_raw_arena%
+%strikepractice_raw_kit%
+%strikepractice_ranked%
+%strikepractice_is_cooldown_(tag)%
+%strikepractice_cooldown _(tag)%
+%strikepractice_duration%
+%strikepractice_total_duration%
+%strikepractice_opponent%
+%strikepractice_opponent_ping%
+%strikepractice_cps%
+%strikepractice_opponent_cps%
+%strikepractice_total_rounds%
+%strikepractice_round%
+%strikepractice_own_wins%
+%strikepractice_opponent_wins%
+%strikepractice_is_bestof%
+%strikepractice_build%
+%strikepractice_ffa_players%
+%strikepractice_ffa_rollback%
+%strikepractice_[sumo/juggernaut/koth/lms/brackets]_started%
+%strikepractice_enemy_team_members%
+%strikepractice_own_team_members%
+%strikepractice_enemy_team_left%
+%strikepractice_own_team_left%
+%strikepractice_search_range1%
+%strikepractice_search_range1%
+%strikepractice_queuetype%
+%strikepractice_wait_time%
+%strikepractice_current_fight_player1%
+%strikepractice_current_fight_player2%
+%strikepractice_player1_ping%
+%strikepractice_player2_ping%
+%strikepractice_player1_cps%
+%strikepractice_player2_cps%
+%strikepractice_players_left%
+%strikepractice_total_players%
+%strikepractice_estimated_time_left%
+%strikepractice_alive%
+%strikepractice_timer%
+%strikepractice_capper%
+%strikepractice_capper_team%
+%strikepractice_juggernaut%
+%strikepractice_limits_update%
+%strikepractice_rankeds_left%
+%strikepractice_rank%
+%strikepractice_unrankeds_left%
+ 
+%strikepractice_top_[stats][number]%
+%strikepractice_top_[stats][number]_value%
 ```
 ----
 
