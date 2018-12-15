@@ -583,6 +583,9 @@ If your plugin isn't shown here and you want it to be added, [open an issue](/he
 - **[Statz](https://www.spigotmc.org/resources/25969/)**
   - [ ] Supports placeholders.
   - [x] Provides own placeholders. [**[[Link|Placeholders#statz]]**]
+- **[StrikePractice 2](https://www.spigotmc.org/resources/46906/)**
+  - [x] Supports placeholders.
+  - [x] Provides own placeholders. [**[[Link|Placeholders#strikepractice-2]]**]
 - **[stTitles](https://www.spigotmc.org/resources/8310/)**
   - [ ] Supports placeholders.
   - [x] Provides own placeholders. [**[[Link|Placeholders#sttitles]]**]
