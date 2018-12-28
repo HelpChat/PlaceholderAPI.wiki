@@ -175,6 +175,9 @@ If your plugin isn't shown here and you want it to be added, [open an issue](/he
 - **[CustomHelp](https://www.spigotmc.org/resources/20606/)**
   - [x] Supports placeholders.
   - [ ] Provides own placeholders. [Link]
+- **[CustomSigns](https://www.spigotmc.org/resources/63569/)**
+  - [x] Supports placeholders.
+  - [ ] Provides own placeholders. [Link]
 
 ----
 ## D
