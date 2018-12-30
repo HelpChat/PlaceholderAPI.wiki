@@ -5,8 +5,11 @@ Please note, that the examples in this page are only available for **Placeholder
 ## First steps
 Before you can actually make use of PlaceholderAPI, you first have to import it into your project.
 
+Current Version: **2.9.2**
+
 ### Import with Maven
 To import PlaceholderAPI, simply add the following code to your **pom.xml**  
+Please replace `{VERSION}` with the above listed version!  
 ```xml
     <repositories>
         <repository>
@@ -18,7 +21,7 @@ To import PlaceholderAPI, simply add the following code to your **pom.xml**
         <dependency>
          <groupId>me.clip</groupId>
           <artifactId>placeholderapi</artifactId>
-          <version>LATEST</version>
+          <version>{VERSION}</version>
          <scope>provided</scope>
         </dependency>
     </dependencies>
