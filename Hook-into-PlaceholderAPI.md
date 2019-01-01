@@ -5,7 +5,7 @@ Please note, that the examples in this page are only available for **Placeholder
 ## First steps
 Before you can actually make use of PlaceholderAPI, you first have to import it into your project.
 
-[![Release](https://img.shields.io/github/release/PlaceholderAPI/PlaceholderApi.svg)](/PlaceholderAPI/PlaceholderAPI/releases/latest)
+Latest version: **2.9.2**
 
 ### Import with Maven
 To import PlaceholderAPI, simply add the following code to your **pom.xml**  
