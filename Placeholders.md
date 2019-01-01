@@ -2652,5 +2652,3 @@ Separate download link: https://www.spigotmc.org/resources/53945/
 %worldguard_region_max_point_y%
 %worldguard_region_max_point_z%
 ```
-
-
