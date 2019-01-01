@@ -1,7 +1,7 @@
 > Version: **2.9.2**  
 > [**Spigot-page**](https://www.spigotmc.org/resources/6245) | [**GitHub-Release***](/PlaceholderAPI/PlaceholderAPI/releases/latest)  
 >
-> *The GitHub release may not be up to date.
+> *The GitHub release may be different from the spigot release
 
 This page is about using PlaceholderAPI in your own plugin, to either let other plugins use your plugin, or just use placeholders from other plugins in your own.
 
