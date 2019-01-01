@@ -30,6 +30,24 @@ Please replace `{VERSION}` with the above listed version!
     </dependencies>
 ```
 
+### Import with Gradle
+Here is how you can import PlaceholderAPI through gradle.  
+Put this into your **Gradle.build**.  
+Replace `{VERSION}` with the version listed at the top of this page.  
+```gradle
+repositories {
+    maven {
+        name = 'placeholderapi'
+        url = 'http://repo.extendedclip.com/content/repositories/placeholderapi/'
+    }
+}
+
+dependencies {
+    compile 'me.clip.placeholderapi:{VERSION}'
+}
+```
+
+
 ### Import manually
 You have to import PlaceholderAPI manually, if you don't use maven.  
 The following example shows the manual import in Eclipse:
