@@ -1,11 +1,14 @@
+> Version: **2.9.2**  
+> [**Spigot-page**](https://www.spigotmc.org/resources/6245) | [**GitHub-Release***](/PlaceholderAPI/PlaceholderAPI/releases/latest)  
+>
+> *The GitHub release may not be up to date.
+
 This page is about using PlaceholderAPI in your own plugin, to either let other plugins use your plugin, or just use placeholders from other plugins in your own.
 
 Please note, that the examples in this page are only available for **PlaceholderAPI 2.0.6 or higher**!
 
 ## First steps
 Before you can actually make use of PlaceholderAPI, you first have to import it into your project.
-
-Latest version: **2.9.2**
 
 ### Import with Maven
 To import PlaceholderAPI, simply add the following code to your **pom.xml**  
