@@ -12,10 +12,9 @@
 - [[Using PlaceholderExpansion to register placeholders in your local jar|Hook-into-PlaceholderAPI#using-placeholder-expansion-to-register-placeholders-in-your-local-jar]]
 
 **[[Create your own expansion|Making-your-own-expansion]]**
-- [[WITHOUT dependencies|Making-your-own-expansion#creating-an-expansion-without-extra-dependencies]]
-- [[WITH dependencies|Making-your-own-expansion#creating-an-expansion-with-extra-dependencies]]
 
 ### Other
+**[[Commands]]**  
 **[[Expansion cloud]]**  
 **[[FAQ]]**  
 **[[Plugins using PlaceholderAPI]]**  
