@@ -101,6 +101,7 @@ If at the place of the download-command is `NO DOWNLOAD COMMAND`, then it does m
 ## **K**
 - **[[KillStats|Placeholders#killstats]]**
 - **[[Kingdoms+|Placeholders#kindoms]]**
+- **[[KP-PVP|Placeholders#kp-pvp]]**
 
 ## **L**
 - **[[LeaderHeads|Placeholders#leaderheads]]**
@@ -143,6 +144,7 @@ If at the place of the download-command is `NO DOWNLOAD COMMAND`, then it does m
 - **[[PointsAPI|Placeholders#pointsapi]]**
 - **[[PremiumVanish|Placeholders#premiumvanish]]**
 - **[[PrisonMines|Placeholders#prisonmines]]**
+- **[[PrisonRanksX|Placeholders#prisonranksx]]**
 - **[[ProQuest|Placeholders#proquest]]**
 - **[[PVPLevels|Placeholders#pvplevels]]**
 - **[[PVP Stats|Placeholders#pvp-stats]]**
@@ -1409,6 +1411,20 @@ This expansion works with both Essentials and EssentialsX (Second one is recomme
 ```
 ----
 
+- ### **[KP-PVP](https://www.spigotmc.org/resources/50969/)**
+> NO DOWNLOAD COMMAND
+
+```
+%kp-pvp_player_kills%
+%kp-pvp_player_deaths%
+%kp-pvp_player_coins%
+%kp-pvp_player_streak%
+%kp-pvp_player_is_on_kitpvp%
+%kp-pvp_players_count_total%
+%kp-pvp_player_kit%
+```
+----
+
 - ### **[LeaderHeads](https://www.spigotmc.org/resources/2079/)**
 > /papi ecloud download LeaderHeads
 
@@ -1875,6 +1891,27 @@ Player-specific placeholder (Gets mine at the current location)
 %prisonmines_time_until_reset%
 %prisonmines_has_timed_reset%
 %prisonmines_has_percentage_reset%
+```
+----
+
+- ### **[PrisonRanksX](https://www.spigotmc.org/resources/55899)**
+> NO DOWNLOAD COMMAND
+
+```
+%prisonranksx_currentrank_name%
+%prisonranksx_currentrank_displayname%
+%prisonranksx_rankup_name%
+%prisonranksx_rankup_displayname%
+%prisonranksx_rankup_progress%
+%prisonranksx_rankup_progress_double%
+%prisonranksx_rankup_percentage%
+%prisonranksx_rankup_cost%
+%prisonranksx_rankup_cost_formatted%
+%prisonranksx_prestige_name%
+%prisonranksx_prestige_displayname%
+%prisonranksx_nextprestige_cost%
+%prisonranksx_nextprestige_cost_formatted%
+%prisonranksx_money%
 ```
 ----
 
